@@ -19856,6 +19856,14 @@ Das Programm rekrutiert aus dem Bauwesen, der Militär- und Luftfahrtindustrie, 
       <Key>StatusIconHydrationKey</Key>
       <Value>Hydratation niedrig</Value>
     </Record>
+	<Record>
+      <Key>StatusIconToxinDescription</Key>
+      <Value>Giftige Gase in der Umgebung erkannt.</Value>
+    </Record>
+	<Record>
+      <Key>StatusIconToxinKey</Key>
+      <Value>Giftige Gase</Value>
+    </Record>
     <Record>
       <Key>StatusWarningLeavingMissionArea</Key>
       <Value>Missionsgebiet wird verlassen</Value>
