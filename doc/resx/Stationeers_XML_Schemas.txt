@@ -1,0 +1,149 @@
+﻿======================================================================
+DATEI: german.xml
+ROOT-TAG: <Deutsch>
+======================================================================
+<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Deutsch</Name>
+  <Code>DE</Code>
+  <Font>font_english</Font>
+
+  <Name>
+  </Name>
+  <Code>
+  </Code>
+  <Font>
+  </Font>
+  <Reagents>
+    <RecordReagent><Key>Flour</Key><Value>Mehl</Value><Unit>g</Unit></RecordReagent>
+    <RecordReagent><Key>Milk</Key><Value>Milch</Value><Unit>ml</Unit></RecordReagent>
+  </Reagents>
+  <Gases>
+    <Record><Key>Oxygen</Key><Value>Sauerstoff</Value></Record>
+    <Record><Key>CarbonDioxide</Key><Value>Kohlendioxid</Value></Record>
+  </Gases>
+  <Actions>
+    <Record><Key>Reload</Key><Value>Nachladen</Value></Record>
+    <Record><Key>Paint</Key><Value>Bemalen</Value></Record>
+  </Actions>
+  <Things>
+    <RecordThing><Key>ApplianceMicrowave</Key><Value>Mikrowelle</Value><Description>Obwohl in den letzten Jahrhunderten unzählige "bessere" Arten des Kochens von {LINK:FoodPage;Essen} erfunden wurden, sind nur wenige so langlebig oder einfach herzustellen wie die OK-Zoomer Mikrowelle. Lizenziert von {LINK:Xigo;Xigo}, basieren die Pläne auf einem klassischen Modell aus der Mitte des 21. Jahrhunderts, was ihr ein charmantes Retro-Gefühl verleiht. Aber keine Sorge, sie bringt {GAS:Water}-Moleküle mehr als angemessen zum Schwingen. 
+          Schraube sie einfach mit einem {THING:ItemWrench} an eine {THING:StructureBench}, um sie mit Strom zu versorgen, folge dem Rezept, und schon kochst du.</Description></RecordThing>
+    <RecordThing><Key>ApplianceReagentProcessor</Key><Value>Reagenzienprozessor</Value><Description>Angesiedelt irgendwo zwischen einem Hochleistungsschmied und dem Alambic eines Alchemisten, verwandelt der {LINK:Xigo;Xigo} Reagenzienprozessor bestimmte Rohmaterialien und Lebensmittel in Koch- und Handwerkszutaten. Unverzichtbar in jeder Weltraumküche; einfach auf der Werkbank festschrauben, und schon kann es losgehen.</Description></RecordThing>
+  </Things>
+  <Slots>
+    <Record><Key>SprayCan</Key><Value>Sprühdose</Value></Record>
+    <Record><Key>GasMask</Key><Value>Gasmaske</Value></Record>
+  </Slots>
+  <Interactables>
+    <Record><Key>Poke</Key><Value>Anstupsen</Value></Record>
+    <Record><Key>Activate</Key><Value>Aktivieren</Value></Record>
+  </Interactables>
+  <Interface>
+    <Record><Key>InventorySort</Key><Value>Sortieren</Value></Record>
+    <Record><Key>InventoryClose</Key><Value>Schließen</Value></Record>
+  </Interface>
+  <Colors>
+    <Record><Key>ColorBlue</Key><Value>Blau</Value></Record>
+    <Record><Key>ColorGray</Key><Value>Grau</Value></Record>
+  </Colors>
+  <Keys>
+    <Record><Key>None</Key><Value>Keine</Value></Record>
+    <Record><Key>Backspace</Key><Value>Rücktaste</Value></Record>
+  </Keys>
+  <Mineables>
+    <Record><Key>Iron</Key><Value>Eisen</Value></Record>
+    <Record><Key>Ice</Key><Value>Eis</Value></Record>
+  </Mineables>
+  <ScreenSpaceToolTips>
+  </ScreenSpaceToolTips>
+  <HelpPage>
+  </HelpPage>
+  <ThingPageOverride>
+  </ThingPageOverride>
+  <HomePageButtonsOverride>
+  </HomePageButtonsOverride>
+  <GameStrings>
+    <Record><Key>ToolRequiredToDeconstruct</Key><Value>{LOCAL:Tool} erforderlich zum &lt;color=red&gt;Abbauen&lt;/color&gt;</Value></Record>
+    <Record><Key>FurnaceCurrentlySmelting</Key><Value>Schmilzt aktuell {LOCAL:OreName} x &lt;color=yellow&gt;{LOCAL:Quantity}&lt;/color&gt;</Value></Record>
+  </GameStrings>
+  <GameTip>
+  </GameTip>
+</Deutsch>
+
+======================================================================
+DATEI: german_help.xml
+ROOT-TAG: <Language>
+======================================================================
+<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Code>DE</Code>
+  <HelpPage>
+    <!--
+
+  <Code>
+  </Code>
+  <HelpPage>
+    <StationpediaPage><!--LEAVE THIS ALONE NEEDED FOR THOSE PAGES--><Key>Home</Key><Title>Home</Title><Text></Text></StationpediaPage>
+    <StationpediaPage><Key>Search</Key><Title>Suche</Title><Text></Text></StationpediaPage>
+  </HelpPage>
+</Language>
+
+======================================================================
+DATEI: german_keys.xml
+ROOT-TAG: <Language>
+======================================================================
+<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Code>DE</Code>
+  <Keys>
+    <Record>
+
+  <Code>
+  </Code>
+  <Keys>
+    <Record><Key>None</Key><Value>keine</Value></Record>
+    <Record><Key>Backspace</Key><Value>Rücktaste</Value></Record>
+  </Keys>
+</Language>
+
+======================================================================
+DATEI: german_tips.xml
+ROOT-TAG: <Language>
+======================================================================
+<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Code>EN</Code>
+<GameTip>
+    <String>Drücke {KEY:HelmetSlot}, {KEY:SuitSlot}, {KEY:BackSlot}, {KEY:UniformSlot} oder {KEY:ToolBeltSlot}, um durch Interaktionen und Slots von Ausrüstungsgegenständen zu schalten, die du trägst. Halte die Taste gedrückt, um zwischen diesem Slot und deinen aktiven Händen zu wechseln.</String>
+    <String>Das Drücken von {KEY:ToggleHandPower} oder {KEY:SecondaryAction} schaltet die Energie für Gegenstände in deiner Hand ein oder aus.</String>
+
+  <Code>
+  </Code>
+  <GameTip>
+    <String>Drücke {KEY:HelmetSlot}, {KEY:SuitSlot}, {KEY:BackSlot}, {KEY:UniformSlot} oder {KEY:ToolBeltSlot}, um durch Interaktionen und Slots von Ausrüstungsgegenständen zu schalten, die du trägst. Halte die Taste gedrückt, um zwischen diesem Slot und deinen aktiven Händen zu wechseln.</String>
+    <String>Das Drücken von {KEY:ToggleHandPower} oder {KEY:SecondaryAction} schaltet die Energie für Gegenstände in deiner Hand ein oder aus.</String>
+  </GameTip>
+</Language>
+
+======================================================================
+DATEI: german_tooltips.xml
+ROOT-TAG: <Deutsch>
+======================================================================
+<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Deutsch</Name>
+  <Code>DE</Code>
+  <Font>font_english</Font>
+
+  <Name>
+  </Name>
+  <Code>
+  </Code>
+  <Font>
+  </Font>
+  <ScreenSpaceToolTips>
+    <Record><Key>StatusIconToxinName</Key><Value>Toxine</Value></Record>
+    <Record><Key>StatusIconToxinDesc</Key><Value>Aktuelles Toxizitätslevel</Value></Record>
+  </ScreenSpaceToolTips>
+</Deutsch>
+

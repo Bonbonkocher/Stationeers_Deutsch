@@ -1111,7 +1111,8 @@
       <Key>ItemCableCoil</Key>
       <Value>Kabelrolle</Value>
       <Description>Körperliche Metaphern sind ermüdend und anthropozentrisch, aber es war Frida Stuppen, die erste {LINK:ODA;ODA} Administratorin, die sagte: "Lasst die Verkabelung wie Nerven und Gefäße sein, die Kraft und Daten gleichermaßen durch die Systeme übertragen, die wir zwischen den Sternen schmieden." Spätere Kommentatoren meinten, sie habe lediglich ein Stück zweifelhafter Ökonomie romantisch verklärt. Wie dem auch sei, Standardverkabelung ist der Anfang eines jeden {LINK:Stationeers;Stationeer's} Netzwerks. 
-      Eine normale Rolle hat eine maximale Leistung von 5kW. Für Anwendungen mit höherer Stromstärke verwende {THING:ItemCableCoilHeavy}.</Description>
+&lt;color=orange&gt;Max. Leistung: 5 kW&lt;/color&gt;.
+Für Anwendungen mit höherer Stromstärke verwende {THING:ItemCableCoilHeavy} oder {THING:ItemCableCoilSuperHeavy}.</Description>
     </RecordThing>
     <RecordThing>
       <Key>ItemChemLightBlue</Key>
@@ -2443,7 +2444,10 @@ Die Geschwindigkeit der Wärmeaufnahme oder des Wärmeverlusts hängt vom jeweil
     <RecordThing>
       <Key>StructurePressureRegulator</Key>
       <Value>Druckregler</Value>
-      <Description>Druckregler steuern den Gasfluss zwischen zwei Rohrnetzen und verschieben Gas, bis ein eingestellter Druck auf der Auslassseite erreicht ist oder der Gasvorrat erschöpft ist. Der Gegendruckregler hingegen arbeitet erst, wenn der Druck auf der Einlassseite den eingestellten Wert überschreitet. Mit einem Maximaldruck von über 20.000 kPa benötigt er Strom für den Betrieb.</Description>
+      <Description>Druckregler steuern den Gasfluss zwischen zwei Rohrnetzen und verschieben Gas, bis ein eingestellter Druck auf der Auslassseite erreicht ist oder der Gasvorrat erschöpft ist.
+Der Gegendruckregler hingegen arbeitet erst, wenn der Druck auf der Einlassseite den eingestellten Wert überschreitet.
+&lt;color=orange&gt;Maximaldruck: von über 20.000 kPa&lt;/color&gt;.
+Benötigt Strom für den Betrieb.</Description>
     </RecordThing>
     <RecordThing>
       <Key>StructureRailing</Key>
@@ -2549,7 +2553,9 @@ Alle Rohre des Gestells müssen angeschlossen sein, sonst zeigt das Gerät einen
     <RecordThing>
       <Key>StructureVolumePump</Key>
       <Value>Volumenpumpe</Value>
-      <Description>Die Volumenpumpe pumpt pumpbare Gase. Sie dient zudem dazu, Rohrnetze in separate Netzwerke aufzuteilen.</Description>
+      <Description>Die Volumenpumpe fördert pro Tick ein fest einstellbares Gasvolumen (in Litern) zwischen zwei Rohrnetzen und trennt diese in separate Netzwerke.
+Da sie unabhängig vom Ausgangsdruck arbeitet, stoppt sie nicht automatisch und kann bei fehlender Steuerung zu Überdruck führen.
+Für den Betrieb wird Strom benötigt.</Description>
     </RecordThing>
     <RecordThing>
       <Key>StructureLiquidValve</Key>
@@ -2758,7 +2764,9 @@ Im Gegensatz zum fortschrittlicheren {THING:StructureFurnace} kann der Lichtboge
     <RecordThing>
       <Key>ItemCableCoilHeavy</Key>
       <Value>Starkstromkabel</Value>
-      <Description>Verwende schwere Kabelrollen für Stromsysteme mit hohem Verbrauch. Im Gegensatz zur {THING:ItemCableCoil}, die nur 5 kW sicher leiten kann, können schwere Kabel bis zu 100 kW übertragen.</Description>
+      <Description>Militärische Kraftmeierei in der Benennung technischer Komponenten ist ebenso plakativ wie ungenau, doch als die ersten Raffinerien und Atmosphärenanlagen den Standardleitungen regelmäßig die Sicherungen heraushauten, soll ein frustrierter {LINK:ODA;ODA}-Versorgungsoffizier nur trocken bemerkt haben: "Wenn der Draht glüht, war er zu dünn." Spätere Kommentatoren meinten, man habe damit lediglich ein überteuertes Zwischenprodukt als Schwerlasttechnik vermarktet. Wie dem auch sei, diese verstärkten Leitungen schließen die Lücke zwischen Basisverkabelung und industrieller Schwerlastversorgung in jedem {LINK:Stationeers;Stationeer's} Netzwerk.
+&lt;color=orange&gt;Max. Leistung: 100 kW&lt;/color&gt;.
+Für einfache Verbraucher genügt eine normale {THING:ItemCableCoil}, für extreme Lasten greife zur {THING:ItemCableCoilSuperHeavy}.</Description>
     </RecordThing>
     <RecordThing>
       <Key>StructureFrameIron</Key>
@@ -9528,8 +9536,10 @@ Alle Rohre des Gestells müssen angeschlossen sein, sonst zeigt das Gerät einen
     <RecordThing>
       <Key>ItemCableCoilSuperHeavy</Key>
       <Value>Hochleistungskabelrolle</Value>
-      <Description />
-    </RecordThing>
+      <Description>Hydrodynamische Vergleiche und umgangssprachliche Wortspiele mit SI-Einheiten sind technisch gesehen unsauber, aber es war Jens, ein leitender Ingenieur von {LINK:Xigo;Xigo}, der angesichts überlasteter Stromnetze sagte: "Wat nutzt das dickste Rohr, wenn kein Saft durchkommt – gebt mir mehr Watt!" Spätere Kommentatoren meinten, er habe lediglich ein profitables Monopol auf Hochstromtechnik romantisch verklärt. Wie dem auch sei, diese massiv geschirmten Leitungen bilden das Rückgrat großer {LINK:Stationeers;Stationeer's} Energienetzwerke.
+&lt;color=orange&gt;Max. Leistung: 500 kW&lt;/color&gt;.
+Für kleinere Stromkreise genügen {THING:ItemCableCoil} oder {THING:ItemCableCoilHeavy}.</Description>
+    </RecordThing> 
     <RecordThing>
       <Key>StructurePacker</Key>
       <Value>Belader</Value>
@@ -9602,7 +9612,7 @@ Alle Rohre des Gestells müssen angeschlossen sein, sonst zeigt das Gerät einen
     </RecordThing>
     <RecordThing>
       <Key>StructureCableFuse500k</Key>
-      <Value>Kabelsicherung (500kW)</Value>
+      <Value>Sicherung (500kW)</Value>
       <Description />
     </RecordThing>
     <RecordThing>
@@ -19855,6 +19865,10 @@ Das Programm rekrutiert aus dem Bauwesen, der Militär- und Luftfahrtindustrie, 
     <Record>
       <Key>StatusIconHydrationKey</Key>
       <Value>Hydratation niedrig</Value>
+    </Record>
+	<Record>
+      <Key>StatusIconToxinKey</Key>
+      <Value>Giftige Gase</Value>
     </Record>
     <Record>
       <Key>StatusWarningLeavingMissionArea</Key>

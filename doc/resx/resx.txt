@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Parsed values are included in capitals surrounded by braces, such as {NAME}.
+The contents of the braces themselves needs to be preserved, but they may freely be moved around within the string.
+The comment field includes the default english string at the time of file generation so is useful for determining when a string has changed.
+Strings for the in-game console typically are printed with no capitalization so will be listed here uncapitalized.
+The filename is used for the locale Code according to ISO 639-1. By default the language name is taken from this. To override this, enter an entry for 'Language'.
+The 'Font' value is a special entry that will be used to select which game font is to be used to allow for special characters.-->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Font">
+    <value>font_english</value>
+    <comment>font_english</comment>
+  </data>
+  <data name="Code">
+    <value>DE</value>
+    <comment>DE</comment>
+  </data>
+  <data name="Language">
+    <value>German</value>
+    <comment>German</comment>
+  </data>
+  <data name="Reagent_Flour">
+    <value>Mehl</value>
+    <comment>Mehl</comment>
+  </data>
+  <data name="Reagent_Flour_Unit">
+    <value>g</value>
+    <comment>g</comment>
+  </data>
+  <data name="Reagent_Carbon">
+    <value>Kohlenstoff</value>
+    <comment>Kohlenstoff</comment>
+  </data>
+  <data name="Reagent_Carbon_Unit">
+    <value>g</value>
+    <comment>g</comment>
+  </data>
+  <data name="Gas_Oxygen">
+    <value>Sauerstoff</value>
+    <comment>Sauerstoff</comment>
+  </data>
+  <data name="Gas_LiquidOzone">
+    <value>Flüssiges Ozon</value>
+    <comment>Flüssiges Ozon</comment>
+  </data>
+  <data name="Action_Reload">
+    <value>Nachladen</value>
+    <comment>Nachladen</comment>
+  </data>
+  <data name="Action_Retract">
+    <value>Einfahren</value>
+    <comment>Einfahren</comment>
+  </data>
+  <data name="Thing_ApplianceMicrowave">
+    <value>Mikrowelle</value>
+    <comment>Mikrowelle</comment>
+  </data>
+  <data name="Thing_ApplianceMicrowave_Description">
+    <value>Obwohl in den letzten Jahrhunderten unzählige "bessere" Arten des Kochens von {LINK:FoodPage;Essen} erfunden wurden, sind nur wenige so langlebig oder einfach herzustellen wie die OK-Zoomer Mikrowelle. Lizenziert von {LINK:Xigo;Xigo}, basieren die Pläne auf einem klassischen Modell aus der Mitte des 21. Jahrhunderts, was ihr ein charmantes Retro-Gefühl verleiht. Aber keine Sorge, sie bringt {GAS:Water}-Moleküle mehr als angemessen zum Schwingen. 
+      Schraube sie einfach mit einem {THING:ItemWrench} an eine {THING:StructureBench}, um sie mit Strom zu versorgen, folge dem Rezept, und schon kochst du.</value>
+    <comment>Obwohl in den letzten Jahrhunderten unzählige "bessere" Arten des Kochens von {LINK:FoodPage;Essen} erfunden wurden, sind nur wenige so langlebig oder einfach herzustellen wie die OK-Zoomer Mikrowelle. Lizenziert von {LINK:Xigo;Xigo}, basieren die Pläne auf einem klassischen Modell aus der Mitte des 21. Jahrhunderts, was ihr ein charmantes Retro-Gefühl verleiht. Aber keine Sorge, sie bringt {GAS:Water}-Moleküle mehr als angemessen zum Schwingen. 
+      Schraube sie einfach mit einem {THING:ItemWrench} an eine {THING:StructureBench}, um sie mit Strom zu versorgen, folge dem Rezept, und schon kochst du.</comment>
+  </data>
+  <data name="Thing_ApplianceReagentProcessor">
+    <value>Reagenzienprozessor</value>
+    <comment>Reagenzienprozessor</comment>
+  </data>
+  <data name="Thing_ApplianceReagentProcessor_Description">
+    <value>Angesiedelt irgendwo zwischen einem Hochleistungsschmied und dem Alambic eines Alchemisten, verwandelt der {LINK:Xigo;Xigo} Reagenzienprozessor bestimmte Rohmaterialien und Lebensmittel in Koch- und Handwerkszutaten. Unverzichtbar in jeder Weltraumküche; einfach auf der Werkbank festschrauben, und schon kann es losgehen.</value>
+    <comment>Angesiedelt irgendwo zwischen einem Hochleistungsschmied und dem Alambic eines Alchemisten, verwandelt der {LINK:Xigo;Xigo} Reagenzienprozessor bestimmte Rohmaterialien und Lebensmittel in Koch- und Handwerkszutaten. Unverzichtbar in jeder Weltraumküche; einfach auf der Werkbank festschrauben, und schon kann es losgehen.</comment>
+  </data>
+  <data name="Thing_ItemKitCrewParts">
+    <value>Bausatz (Besatzungsteile)</value>
+    <comment>Bausatz (Besatzungsteile)</comment>
+  </data>
+  <data name="Slot_SprayCan">
+    <value>Sprühdose</value>
+    <comment>Sprühdose</comment>
+  </data>
+  <data name="Slot_Crate">
+    <value>Kisten-Slot</value>
+    <comment>Kisten-Slot</comment>
+  </data>
+  <data name="Interactable_Poke">
+    <value>Anstupsen</value>
+    <comment>Anstupsen</comment>
+  </data>
+  <data name="Interactable_IncrementIndex">
+    <value>Erhöhen</value>
+    <comment>Erhöhen</comment>
+  </data>
+  <data name="Interface_InventorySort">
+    <value>Sortieren</value>
+    <comment>Sortieren</comment>
+  </data>
+  <data name="Interface_TraderCommunication">
+    <value>Händler-Kommunikation</value>
+    <comment>Händler-Kommunikation</comment>
+  </data>
+  <data name="Interface_TraderCommunicationText">
+    <value>Der Händler wartet auf eine atembare Atmosphäre, bevor er das Shuttle verlässt.</value>
+    <comment>Der Händler wartet auf eine atembare Atmosphäre, bevor er das Shuttle verlässt.</comment>
+  </data>
+  <data name="Color_ColorBlue">
+    <value>Blau</value>
+    <comment>Blau</comment>
+  </data>
+  <data name="Color_ColorGold">
+    <value>Gold</value>
+    <comment>Gold</comment>
+  </data>
+  <data name="Key_None_page0">
+    <value>Keine</value>
+    <comment>Keine</comment>
+  </data>
+  <data name="Key_Joystick8Button19_page0">
+    <value>Joystick8 Taste19</value>
+    <comment>Joystick8 Taste19</comment>
+  </data>
+  <data name="Mineable_Iron">
+    <value>Eisen</value>
+    <comment>Eisen</comment>
+  </data>
+  <data name="Mineable_Cobalt">
+    <value>Kobalt</value>
+    <comment>Kobalt</comment>
+  </data>
+  <data name="GameString_ToolRequiredToDeconstruct">
+    <value>{LOCAL:Tool} erforderlich zum &lt;color=red&gt;Abbauen&lt;/color&gt;</value>
+    <comment>{LOCAL:Tool} erforderlich zum &lt;color=red&gt;Abbauen&lt;/color&gt;</comment>
+  </data>
+  <data name="GameString_Waste">
+    <value>Abfall</value>
+    <comment>Abfall</comment>
+  </data>
+  <data name="Key_None_page2">
+    <value>keine</value>
+    <comment>keine</comment>
+  </data>
+  <data name="Key_Joystick8Button19_page2">
+    <value>Joystick8 Taste19</value>
+    <comment>Joystick8 Taste19</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconToxinName">
+    <value>Toxine</value>
+    <comment>Toxine</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconToxinDesc">
+    <value>Aktuelles Toxizitätslevel</value>
+    <comment>Aktuelles Toxizitätslevel</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconToxinWarning">
+    <value>Beachtung erforderlich</value>
+    <comment>Beachtung erforderlich</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconToxinCritical">
+    <value>In kritischem Zustand</value>
+    <comment>In kritischem Zustand</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconToxinDescription">
+    <value>Giftige Gase in der Umgebung erkannt.</value>
+    <comment>Giftige Gase in der Umgebung erkannt.</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconHydrationDesc">
+    <value>Hydrierung ist niedrig</value>
+    <comment>Hydrierung ist niedrig</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconHydrationKey">
+    <value>Hydrierung niedrig</value>
+    <comment>Hydrierung niedrig</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_HydrationCaution">
+    <value>Warnung: Hydrierung</value>
+    <comment>Warnung: Hydrierung</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_HydrationCritical">
+    <value>Hydrierung kritisch</value>
+    <comment>Hydrierung kritisch</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconOxygenName">
+    <value>Sauerstoffversorgung</value>
+    <comment>Sauerstoffversorgung</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconOxygenDesc">
+    <value>Die Atmosphäre, die du atmest, verursacht Lungenschäden.</value>
+    <comment>Die Atmosphäre, die du atmest, verursacht Lungenschäden.</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconOxygenWarning">
+    <value>Anzugtank wird leer, Beachtung erforderlich</value>
+    <comment>Anzugtank wird leer, Beachtung erforderlich</comment>
+  </data>
+  <data name="ScreenSpaceToolTip_StatusIconOxyegnCritical">
+    <value>Anzugtank kritisch, Sauerstofftank ersetzen</value>
+    <comment>Anzugtank kritisch, Sauerstofftank ersetzen</comment>
+  </data>
+</root>

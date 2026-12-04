@@ -1,0 +1,156 @@
+20:21:13: help
+20:21:13: Tags: [launch] usable as launch arg | [game] requires loaded game | [host] host or singleplayer only | [mp] multiplayer only | [sp] singleplayer only | [creative] creative mode only
+20:21:13: achievements
+20:21:13: addgas
+20:21:13: announce
+20:21:13: assetdisplay
+20:21:13: atmos
+20:21:13: ban
+20:21:13: camera
+20:21:13: celestial
+20:21:13: cleanupplayers
+20:21:13: clear
+20:21:13: clientinfo
+20:21:13: debugthreads
+20:21:13: deletelooseitems
+20:21:13: deletenear
+20:21:13: deleteoutofbounds
+20:21:13: densepools
+20:21:13: difficulty
+20:21:13: discord
+20:21:13: dlc
+20:21:13: emote
+20:21:13: entity
+20:21:13: exit
+20:21:13: exportworld
+20:21:13: expression
+20:21:13: file
+20:21:13: geyser
+20:21:13: help
+20:21:13: helperhints
+20:21:13: join
+20:21:13: joingame
+20:21:13: keybindings
+20:21:13: kick
+20:21:13: leave
+20:21:13: legacycpu
+20:21:13: liquid
+20:21:13: listnetworkdevices
+20:21:13: load
+20:21:13: loadgame
+20:21:13: loadlatest
+20:21:13: localization
+20:21:13: lod
+20:21:13: log
+20:21:13: logtoclipboard
+20:21:13: loworbitstation
+20:21:13: map
+20:21:13: masterserver
+20:21:13: minables
+20:21:13: netconfig
+20:21:13: network
+20:21:13: new
+20:21:13: newgame
+20:21:13: orbit
+20:21:13: organs
+20:21:13: pause
+20:21:13: physics
+20:21:13: plant
+20:21:13: player
+20:21:13: power
+20:21:13: prefabs
+20:21:13: printgasinfo
+20:21:13: profiler
+20:21:13: proxy
+20:21:13: pylonlog
+20:21:13: quit
+20:21:13: regeneraterooms
+20:21:13: region
+20:21:13: reloadterraintexture
+20:21:13: reset
+20:21:13: rocket
+20:21:13: roomevaluator
+20:21:13: save
+20:21:13: say
+20:21:13: serverrun
+20:21:13: setbatteries
+20:21:13: settings
+20:21:13: settingspath
+20:21:13: slp
+20:21:13: spacemap
+20:21:13: spacemapnode
+20:21:13: spda_currentkey
+20:21:13: spda_dumpkeys
+20:21:13: stationpediacenter
+20:21:13: status
+20:21:13: steam
+20:21:13: storm
+20:21:13: structure
+20:21:13: structurenetwork
+20:21:13: systeminfo
+20:21:13: teleport
+20:21:13: terrain
+20:21:13: terraineditor
+20:21:13: test
+20:21:13: testbytearray
+20:21:13: testoctree
+20:21:13: thing
+20:21:13: thumbnail
+20:21:13: trader
+20:21:13: unstuck
+20:21:13: upnp
+20:21:13: vegetation
+20:21:13: version
+20:21:13: voxelfillnear
+20:21:13: windowheight
+20:21:13: world
+20:21:13: worldsetting
+20:21:17: localization CheckKeys german
+20:21:17: checking 59 status updates
+20:21:17: missing status update string for 'Acceleration'
+20:21:17: missing status update string for 'SanitationCritical'
+20:21:17: missing status update string for 'SoiledCritical'
+20:21:17: missing status update string for 'SanitationCaution'
+20:21:17: missing status update string for 'ConnectedSlot'
+20:21:17: missing status update string for 'LifeSuspended'
+20:21:17: missing status update string for 'RefreshedNotice'
+20:21:17: missing status update string for 'Respawn Stress'
+20:21:17: missing status update string for 'StimulantNotice'
+20:21:17: missing status update string for 'StunNotice'
+20:21:17: checking 1779 prefabs
+20:21:17: localization key missing entirely for prefab 'ItemWreckageArcFurnace'
+20:21:17: localization key missing entirely for prefab 'ItemWreckageSteelCornerSmall'
+20:21:17: localization key missing entirely for prefab 'ShuttlecraftMkII'
+20:21:17: localization key missing entirely for prefab 'StructureCrewUmbilicalDoor'
+20:21:17: localization key missing entirely for prefab 'StructureGeyser'
+20:21:17: localization key missing entirely for prefab 'StructureFiltrationMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureAirConditionerMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureElectrolyzerMirrored'
+20:21:17: localization key missing entirely for prefab 'H2CombustorMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureNitrolyzerMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureCondensationChamberMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureEvaporationChamberMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureLargeDirectHeatExchangeGastoLiquidMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureSuperLargeDirectHeatExchangeGastoLiquidMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureSorterMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureLogicSorterMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureVolumePumpMirrored'
+20:21:17: localization key missing entirely for prefab 'StructurePressureRegulatorMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureBackPressureRegulatorMirrored'
+20:21:17: localization key missing entirely for prefab 'StructurePressurantValveMirrored'
+20:21:17: localization key missing entirely for prefab 'StructurePurgeValveMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureLiquidVolumePumpMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureLiquidPressureRegulatorMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureBackLiquidPressureRegulatorMirrored'
+20:21:17: localization key missing entirely for prefab 'StructureAdvancedFurnaceMirrored'
+20:21:17: checking 482 interfaces
+20:21:17: localized interface key contains illegal characters for 'SurveyTargetRichness'
+20:21:17: localized interface key contains illegal characters for 'SurveyTargetSize'
+20:21:17: localized interface key contains illegal characters for 'SurveyTargetComposition'
+20:21:17: localized interface key contains illegal characters for 'SurveyTarget25PercentBoost'
+20:21:17: localized interface key contains illegal characters for 'SurveyTarget10PercentBoost'
+20:21:17: localized interface missing key for 'Item Label'
+20:21:17: localized interface key contains illegal characters for 'SurveyTargetDensity'
+20:21:17: broken 1 keys
+20:21:17: missing 35 strings
+20:21:24: log console_dump.txt

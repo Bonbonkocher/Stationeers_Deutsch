@@ -17,6 +17,14 @@
       <Value>Beachtung erforderlich</Value>
     </Record>
     <Record>
+      <Key>StatusIconToxinCritical</Key>
+      <Value>In kritischem Zustand</Value>
+    </Record>
+	<Record>
+      <Key>StatusIconToxinDescription</Key>
+      <Value>Giftige Gase in der Umgebung erkannt.</Value>
+    </Record>
+    <Record>
       <Key>StatusIconHydrationDesc</Key>
       <Value>Hydrierung ist niedrig</Value>
     </Record>
@@ -31,10 +39,6 @@
     <Record>
       <Key>HydrationCritical</Key>
       <Value>Hydrierung kritisch</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconToxinCritical</Key>
-      <Value>In kritischem Zustand</Value>
     </Record>
     <Record>
       <Key>StatusIconOxygenName</Key>
