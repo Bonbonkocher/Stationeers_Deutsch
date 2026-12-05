@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Language xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Deutsch</Name>
   <Code>DE</Code>
@@ -9539,7 +9539,7 @@ Alle Rohre des Gestells müssen angeschlossen sein, sonst zeigt das Gerät einen
       <Description>Hydrodynamische Vergleiche und umgangssprachliche Wortspiele mit SI-Einheiten sind technisch gesehen unsauber, aber es war Jens, ein leitender Ingenieur von {LINK:Xigo;Xigo}, der angesichts überlasteter Stromnetze sagte: "Wat nutzt das dickste Rohr, wenn kein Saft durchkommt – gebt mir mehr Watt!" Spätere Kommentatoren meinten, er habe lediglich ein profitables Monopol auf Hochstromtechnik romantisch verklärt. Wie dem auch sei, diese massiv geschirmten Leitungen bilden das Rückgrat großer {LINK:Stationeers;Stationeer's} Energienetzwerke.
 &lt;color=orange&gt;Max. Leistung: 500 kW&lt;/color&gt;.
 Für kleinere Stromkreise genügen {THING:ItemCableCoil} oder {THING:ItemCableCoilHeavy}.</Description>
-    </RecordThing> 
+    </RecordThing>
     <RecordThing>
       <Key>StructurePacker</Key>
       <Value>Belader</Value>
@@ -19866,7 +19866,7 @@ Das Programm rekrutiert aus dem Bauwesen, der Militär- und Luftfahrtindustrie, 
       <Key>StatusIconHydrationKey</Key>
       <Value>Hydratation niedrig</Value>
     </Record>
-	<Record>
+    <Record>
       <Key>StatusIconToxinKey</Key>
       <Value>Giftige Gase</Value>
     </Record>
@@ -31272,6 +31272,14 @@ Status: {LOCAL:StatusValue}</Value>
     <Record>
       <Key>ActionTarget</Key>
       <Value>Ziel </Value>
+    </Record>
+    <Record>
+      <Key>RocketDeployFailNoPayload</Key>
+      <Value>Keine Nutzlast zum Absetzen vorhanden</Value>
+    </Record>
+    <Record>
+      <Key>ConstructionBlockedByDynamic</Key>
+      <Value>Bau durch {LOCAL:Thing} blockiert</Value>
     </Record>
   </GameStrings>
   <GameTip />

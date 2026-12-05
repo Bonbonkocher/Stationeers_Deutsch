@@ -4,10 +4,14 @@ $scriptDir  = Split-Path -Parent $MyInvocation.MyCommand.Path
 $rootDir    = Split-Path -Parent $scriptDir
 $relSubPath = "rocketstation_Data\StreamingAssets\Language"
 
-$newEnDir   = Join-Path -Path $rootDir -ChildPath "StationeersEN\$relSubPath"
-$oldEnDir   = Join-Path -Path $rootDir -ChildPath "StationeersEN_OLD\$relSubPath"
-$curDeDir   = Join-Path -Path $rootDir -ChildPath "StationeersDE\$relSubPath"
-$outputDir  = Join-Path -Path $rootDir -ChildPath "Diff_Results"
+$newEnDir   = Join-Path -Path $rootDir -ChildPath "ref\StationeersEN\$relSubPath"
+$oldEnDir   = Join-Path -Path $rootDir -ChildPath "ref\StationeersEN_OLD\$relSubPath"
+$curDeDir   = Join-Path -Path $rootDir -ChildPath "mod\GameData\Language"
+$outputDir  = Join-Path -Path $rootDir -ChildPath "ref\Diff_Results"
+$customKeysFile = Join-Path -Path $scriptDir -ChildPath "custom_keys.txt"
+$customKeys = if (Test-Path -LiteralPath $customKeysFile) {
+    Get-Content -LiteralPath $customKeysFile -Encoding UTF8 | Where-Object { $_.Trim() -ne "" -and -not $_.StartsWith("#") }
+} else { @() }
 
 if (-not (Test-Path -LiteralPath $outputDir)) {
     New-Item -ItemType Directory -Path $outputDir | Out-Null
@@ -105,9 +109,9 @@ foreach ($item in $fileMapping) {
     }
 
     foreach ($key in $curDe.Keys) {
-        if (-not $newEn.Contains($key)) {
-            $obsoleteInDe += $curDe[$key]
-        }
+      if (-not $newEn.Contains($key) -and $key -notin $customKeys) {
+        $obsoleteInDe += $curDe[$key]
+      }
     }
 
     Write-Host "  Fehlt in DE  : $($missingInDe.Count)" -ForegroundColor $(if ($missingInDe.Count -gt 0) { 'Yellow' } else { 'Green' })

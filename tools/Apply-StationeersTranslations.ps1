@@ -4,8 +4,8 @@ $scriptDir  = Split-Path -Parent $MyInvocation.MyCommand.Path
 $rootDir    = Split-Path -Parent $scriptDir
 $relSubPath = "rocketstation_Data\StreamingAssets\Language"
 
-$curDeDir   = Join-Path -Path $rootDir -ChildPath "StationeersDE\$relSubPath"
-$inputDir   = Join-Path -Path $rootDir -ChildPath "Diff_Translation"
+$curDeDir   = Join-Path -Path $rootDir -ChildPath "mod\GameData\Language"
+$inputDir   = Join-Path -Path $rootDir -ChildPath "ref\Diff_Translation"
 
 $fileMapping = @(
     @{ JSON = "english.diff.json";          DE = "german.xml" },
@@ -111,7 +111,7 @@ foreach ($item in $fileMapping) {
     $xmlSettings = New-Object System.Xml.XmlWriterSettings
     $xmlSettings.Indent = $true
     $xmlSettings.IndentChars = "  "
-    $xmlSettings.Encoding = [System.Text.Encoding]::UTF8
+    $xmlSettings.Encoding = New-Object System.Text.UTF8Encoding $false
 
     $writer = [System.Xml.XmlWriter]::Create($dePath, $xmlSettings)
     try {

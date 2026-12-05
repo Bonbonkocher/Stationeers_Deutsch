@@ -1,0 +1,2 @@
+Interface/StatusIconToxinKey
+ScreenSpaceToolTips/StatusIconToxinDescription

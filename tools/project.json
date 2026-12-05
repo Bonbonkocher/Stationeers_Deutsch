@@ -1,0 +1,24 @@
+{
+  "projectName": "Stationeers_Deutsch",
+  "modType": "language-pack",
+  "modFolder": "mod",
+  "version": {
+    "versionGame": "0.2.6429.27802",
+    "versionProjekt": "1.0.4"
+  },
+  "steam": {
+    "enabled": true,
+    "steamName": "Stationeers-Deutsch",
+    "login": "Bonbonkocher",
+    "appId": "544550",
+    "workshopId": "3694636517"
+  },
+  "zips": {
+    "buildModZip": true,
+    "buildGameOverrideZip": true
+  },
+  "csharp": {
+    "enabled": false,
+    "csprojPath": ""
+  }
+}

@@ -1,0 +1,23 @@
+﻿{
+    "File": "english.xml",
+    "MissingInDe": [
+        {
+            "Section": "GameStrings",
+            "Key": "RocketDeployFailNoPayload",
+            "Value": "Keine Nutzlast zum Absetzen vorhanden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ConstructionBlockedByDynamic",
+            "Value": "Bau durch {LOCAL:Thing} blockiert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        }
+    ],
+    "ModifiedInEn": [],
+    "ObsoleteInDe": []
+}

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <Name>Stationeers_Deutsch-Mod</Name>
+  <Name>Stationeers-Deutsch</Name>
   <Author>Bonbonkocher</Author>
-  <Version>v0.2.6429.27802_1.0.4</Version>
+  <Version>0.2.6429.27802_1.0.4</Version>
   <Description>
-    Dieser Mod Bearbeitet die Deutsche Uebersetzung. Die ÃƒÂ¼bersetzung ist Mein eigenes ÃƒÅ“bersetztung oder meiner Meinung Falsch war.
+    Dieser Mod Bearbeitet die Deutsche Uebersetzung. Die Übersetzung ist Mein eigenes Übersetzung oder meiner Meinung Falsch war.
   </Description>
   <ChangeLog xsi:nil="true" />
   <WorkshopHandle>3694636517</WorkshopHandle>
