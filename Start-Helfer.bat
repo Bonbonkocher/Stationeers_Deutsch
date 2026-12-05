@@ -1,6 +1,5 @@
 @echo off
 chcp 65001 >nul
-title Stationeers Github Helfer Tool
 set OrdnerPfad=tools
 set scriptName=GitHelferProgramm.ps1
 
