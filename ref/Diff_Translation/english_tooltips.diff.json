@@ -1,0 +1,144 @@
+﻿{
+    "File": "english_tooltips.xml",
+    "MissingInDe": [
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconAccelerationName",
+            "Value": "Beschleunigung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconAccelerationDesc",
+            "Value": "Hohe G-Kräfte",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconSanitationName",
+            "Value": "Hygienebedürfnis",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconSoiledName",
+            "Value": "Verschmutzt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconHealingName",
+            "Value": "Heilung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconStimulantName",
+            "Value": "Stimulans",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StatusIconStunNotice",
+            "Value": "Betäubt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        }
+    ],
+    "ModifiedInEn": [],
+    "ObsoleteInDe": [
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "Acceleration",
+            "Value": "Beschleunigung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "SanitationCritical",
+            "Value": "Hygiene kritisch",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "SoiledCritical",
+            "Value": "Stark verschmutzt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "SanitationCaution",
+            "Value": "Hygiene-Warnung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "ConnectedSlot",
+            "Value": "Verbundener Slot",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "LifeSuspended",
+            "Value": "Vitalfunktionen pausiert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "RefreshedNotice",
+            "Value": "Erfrischt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "Respawn Stress",
+            "Value": "Respawn-Stress",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StimulantNotice",
+            "Value": "Stimulans aktiv",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "ScreenSpaceToolTips",
+            "Key": "StunNotice",
+            "Value": "Betäubt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        }
+    ]
+}

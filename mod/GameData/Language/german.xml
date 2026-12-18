@@ -9653,7 +9653,7 @@ Für kleinere Stromkreise genügen {THING:ItemCableCoil} oder {THING:ItemCableCo
     <RecordThing>
       <Key>DynamicPayloadDeliveryContainer</Key>
       <Value>Nutzlast-Liefercontainer</Value>
-      <Description>Wenn er an einer {THING:StructureRocketLargePayloadBay} befestigt ist, kann der {THING:DynamicPayloadDeliveryContainer} im niedrigen Orbit abgeworfen werden, um Vorräte an jeden Ort auf der Karte zu liefern.</Description>
+      <Description>Wenn er an einer {THING:StructureRocketLargePayloadBay} oder {THING:StructureLargePayloadBay} befestigt ist, kann der {THING:DynamicPayloadDeliveryContainer} im niedrigen Orbit abgeworfen werden, um Vorräte an jeden Ort auf der Karte zu liefern. Verwende den {THING:ItemWrench}, um ihn in der Bucht zu befestigen.</Description>
     </RecordThing>
     <RecordThing>
       <Key>ItemKitPayloadDeliveryContainer</Key>
@@ -10240,6 +10240,45 @@ Er verfügt über einen einzelnen Knotenpunkt, der eine Trasse aus {THING:ItemCa
     <RecordThing>
       <Key>ItemKitCrewParts</Key>
       <Value>Bausatz (Besatzungsteile)</Value>
+    </RecordThing>
+    <!-- 5 fehlende Basisspiel-Prefabs aus localization CheckKeys german -->
+    <RecordThing>
+      <Key>StructureForge</Key>
+      <Value>Schmiede</Value>
+      <Description>Die Schmiede benötigt eine Schwerelosigkeits-Umgebung (Zero-G). Sie verdoppelt die Effizienz (2x) bei der Herstellung von Superlegierungen, wenn die Schmiedeschritte korrekt befolgt werden. Sobald die Schmiede den richtigen Temperatur- und Druckbereich für die Legierung erreicht hat, ziehe den Fortschrittshebel. Danach zeigen die Anzeigen für Temperatur und Druck das nächste Schmiedeziel an. Bringe die Schmiede auf diesen Wert und ziehe den Fortschrittshebel erneut, um den nächsten Schritt auszulösen. Sind alle Schritte erfüllt, leuchten die vier Kontrollleuchten blau und die 2x-Ausgangseffizienz wird angewendet. Verlässt man das Temperatur- oder Druckfenster der Legierung, wird der Schmiedevorgang zurückgesetzt.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitForge</Key>
+      <Value>Bausatz (Schmiede)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructureLargePayloadBay</Key>
+      <Value>Orbitale Nutzlastbucht</Value>
+      <Description>Die {THING:StructureLargePayloadBay} dient als Befestigungspunkt für den {THING:DynamicPayloadDeliveryContainer}. Verwende den {THING:ItemWrench}, um den {THING:DynamicPayloadDeliveryContainer} im Nutzlast-Slot zu befestigen. Stelle den Abwurfort über die Räder für die Logikvariablen PositionX und PositionZ am Gerät ein. Nutze den Abwurf-Hebel (Öffnen), um den {THING:DynamicPayloadDeliveryContainer} zum Zielort zu starten. Der {THING:DynamicPayloadDeliveryContainer} muss vor dem Start zugeschweißt sein.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitLargePayloadBay</Key>
+      <Value>Bausatz (Orbitale Nutzlastbucht)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitCrewModule</Key>
+      <Value>Bausatz (Crew-Modul)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitPylonMicrowaveOrbital</Key>
+      <Value>Bausatz (Orbitaler Mikrowellen-Pylon)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveOrbital</Key>
+      <Value>Orbitaler Mikrowellen-Pylon</Value>
+      <Description>Mikrowellen-Pylone dienen zur Übertragung von Strom und Daten zwischen einer Bodenstation und einer Orbitalstation. Wie Strom-Pylone überbrücken und verbinden sie zwei Kabelnetzwerke, sodass du mit deiner Orbitalstation kommunizieren oder überschüssigen Solarstrom aus dem Orbit zum Boden übertragen kannst. Ein orbitaler Mikrowellen-Pylon kann nur im niedrigen Orbit gebaut werden, verbindet sich mit einem {THING:StructurePowerPylonMicrowaveGround} und benötigt freie Sicht zum Boden. Stelle das Ziel mit der Schraube ein und ziehe dann den Hebel, um die Verbindung zu aktivieren. Das Ausschalten eines Pylons oder das Blockieren der Sichtlinie unterbricht die Verbindung. Das Ziel kann nicht geändert werden, solange der Pylon eingeschaltet ist.
+      </Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveGround</Key>
+      <Value>Boden-Mikrowellen-Pylon</Value>
+      <Description>Mikrowellen-Pylone dienen zur Übertragung von Strom und Daten zwischen einer Bodenstation und einer Orbitalstation. Wie Strom-Pylone überbrücken und verbinden sie zwei Kabelnetzwerke, sodass du mit deiner Orbitalstation kommunizieren oder überschüssigen Solarstrom aus dem Orbit zum Boden übertragen kannst. Der Boden-Mikrowellen-Pylon wird auf der Oberfläche gebaut, verbindet sich mit einem {THING:StructurePowerPylonMicrowaveOrbital} und benötigt freie Sicht zum Himmel. Stelle das Ziel mit der Schraube ein und ziehe dann den Hebel, um die Verbindung zu aktivieren. Das Ausschalten eines Pylons oder das Blockieren der Sichtlinie unterbricht die Verbindung. Das Ziel kann nicht geändert werden, solange der Pylon eingeschaltet ist.
+      </Description>
     </RecordThing>
   </Things>
   <Slots>
@@ -31280,6 +31319,340 @@ Status: {LOCAL:StatusValue}</Value>
     <Record>
       <Key>ConstructionBlockedByDynamic</Key>
       <Value>Bau durch {LOCAL:Thing} blockiert</Value>
+    </Record>
+    <Record>
+      <Key>PayloadWeldToOpenClose</Key>
+      <Value>Schweißgerät zum Öffnen/Schließen erforderlich</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayPayloadNotSealed</Key>
+      <Value>Nutzlast muss zugeschweißt sein</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDropPathBlocked</Key>
+      <Value>Abwurfweg ist blockiert</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayReady</Key>
+      <Value>Bereit zum Abwurf</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDeploying</Key>
+      <Value>Wird abgeworfen</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetX</Key>
+      <Value>Ziel X &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetZ</Key>
+      <Value>Ziel Z &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>CrewChairHeading</Key>
+      <Value>Bildschirmverbindung</Value>
+    </Record>
+    <Record>
+      <Key>CrewChairDescription</Key>
+      <Value>Aktuell verbunden mit {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeCurrentNodeType</Key>
+      <Value>Gibt den NodeType als Ganzzahl für den aktuellen Standort einer Rakete zurück</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeTargetNodeType</Key>
+      <Value>Gibt den NodeType als Ganzzahl für den Zielort einer Rakete zurück</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyConvected</Key>
+      <Value>Die beim letzten Atmosphären-Tick durch Konvektion mit der Umgebung ausgetauschte Energie in Joule. Positive Werte entziehen der internen Atmosphäre Wärme (Kühlung); negative Werte führen Wärme zu.</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyRadiated</Key>
+      <Value>Die beim letzten Atmosphären-Tick an die Umgebung abgestrahlte Energie in Joule, abzüglich solarer Erwärmung. Positive Werte entziehen der internen Atmosphäre Wärme (Kühlung); negative Werte führen Wärme zu.</Value>
+    </Record>
+    <Record>
+      <Key>Inject</Key>
+      <Value>Injizieren</Value>
+    </Record>
+    <Record>
+      <Key>ForceDefecate</Key>
+      <Value>Entleerung erzwingen</Value>
+    </Record>
+    <Record>
+      <Key>GForce</Key>
+      <Value>G-Kraft</Value>
+    </Record>
+    <Record>
+      <Key>BreathingEfficiency</Key>
+      <Value>Atmung</Value>
+    </Record>
+    <Record>
+      <Key>UndergoingAcceleration</Key>
+      <Value>Starke Beschleunigung aktiv.</Value>
+    </Record>
+    <Record>
+      <Key>MedicalEffectsDescription</Key>
+      <Value>Effekte wurden künstlich herbeigeführt</Value>
+    </Record>
+    <Record>
+      <Key>CryoStatusHeading</Key>
+      <Value>Status</Value>
+    </Record>
+    <Record>
+      <Key>HealingHeading</Key>
+      <Value>Medizinisch induzierte Heilung</Value>
+    </Record>
+    <Record>
+      <Key>CryogenicHealingHeading</Key>
+      <Value>Kryogene Heilung</Value>
+    </Record>
+    <Record>
+      <Key>StimulantHeading</Key>
+      <Value>Medizinisch induziertes Stimulans</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedHeader</Key>
+      <Value>Vitalfunktionen pausiert</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedDescription</Key>
+      <Value>Stoffwechselprozesse sind ausgesetzt.</Value>
+    </Record>
+    <Record>
+      <Key>StunnedHeading</Key>
+      <Value>Medizinisch induzierte Betäubung</Value>
+    </Record>
+    <Record>
+      <Key>SanitationDescription</Key>
+      <Value>Du musst bald auf die Toilette – suche eine &lt;color=yellow&gt;Toilette&lt;/color&gt;
+oder nutze einen &lt;color=yellow&gt;Abfallbeutel&lt;/color&gt;, sonst könntest du deinen &lt;color=yellow&gt;Anzug&lt;/color&gt; verschmutzen.</Value>
+    </Record>
+    <Record>
+      <Key>SoiledHeading</Key>
+      <Value>Verschmutzte Umgebung</Value>
+    </Record>
+    <Record>
+      <Key>SoiledDescription</Key>
+      <Value>Die aktuelle Umgebung setzt dich &lt;color=orange&gt;verunreinigtem Wasser&lt;/color&gt; aus.
+Entferne dich oder spüle deinen &lt;color=yellow&gt;Anzug&lt;/color&gt; aus, um es zu beseitigen.</Value>
+    </Record>
+    <Record>
+      <Key>SanitationPacketFull</Key>
+      <Value>{LOCAL:Thing} ist voll</Value>
+    </Record>
+    <Record>
+      <Key>DefecateSuitFail</Key>
+      <Value>Fehlgeschlagen: Anzug wird getragen</Value>
+    </Record>
+    <Record>
+      <Key>DefecateNeedFail</Key>
+      <Value>Fehlgeschlagen: Kein Bedürfnis</Value>
+    </Record>
+    <Record>
+      <Key>DefecatePacketFull</Key>
+      <Value>Fehlgeschlagen: Beutel voll</Value>
+    </Record>
+    <Record>
+      <Key>DifficultyCannotDefecateThroughSuit</Key>
+      <Value>&lt;color=yellow&gt;Verrichten der Notdurft&lt;/color&gt; durch einen &lt;color=white&gt;Anzug&lt;/color&gt; ist &lt;color=red&gt;deaktiviert&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>GravityDescription</Key>
+      <Value>Die auf die Rakete wirkende Gravitationsbeschleunigung in m/s.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionHealthDamage</Key>
+      <Value>Der gesamte Gesundheitsschaden der Entität</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionStunDamage</Key>
+      <Value>Die Höhe des Betäubungsschadens der Entität</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispense</Key>
+      <Value>Das Gerät gibt einmalig etwas aus; wird im Logikmodus für Exportgeräte genutzt.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispenseSlot</Key>
+      <Value>Auf den Index eines gelagerten Gegenstands setzen, um diesen einmalig auszugeben. Danach wird der Wert auf -1 zurückgesetzt. -1 bedeutet Leerlauf.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingInput2</Key>
+      <Value>Die Einstellung für Eingang 2.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingOutput2</Key>
+      <Value>Die Einstellung für Ausgang 2.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionAdvance</Key>
+      <Value>Auf 1 setzen, um den Fortschrittshebel zu ziehen und den Prozess in die nächste Stufe zu bewegen.</Value>
+    </Record>
+    <Record>
+      <Key>ForgeRequiresZeroGravity</Key>
+      <Value>Benötigt Schwerelosigkeit für den Betrieb</Value>
+    </Record>
+    <Record>
+      <Key>ForgeAdvance</Key>
+      <Value>Weiter</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetTemperature</Key>
+      <Value>Temperatur {LOCAL:Current} Ziel {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetPressure</Key>
+      <Value>Druck {LOCAL:Current} Ziel {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputCrewModule</Key>
+      <Value>Wird &lt;color=white&gt;ausgegeben&lt;/color&gt; in {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>CableRunTooLong</Key>
+      <Value>Kabelstrecke ist zu lang</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoValidTarget</Key>
+      <Value>Kein gültiges Ziel für die Kabelstrecke</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNotEnoughCable</Key>
+      <Value>Nicht genug &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt; (&lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt;) für diese Strecke</Value>
+    </Record>
+    <Record>
+      <Key>CableRunLength</Key>
+      <Value>Platziere &lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt; x {LOCAL:Cable} (kostet &lt;color=yellow&gt;{LOCAL:Cost}&lt;/color&gt; x &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt;)</Value>
+    </Record>
+    <Record>
+      <Key>LoadingScreenDeserializingPylons</Key>
+      <Value>Lade Pylone...</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoCoil</Key>
+      <Value>Keine Kabelspule zum Verlegen</Value>
+    </Record>
+    <Record>
+      <Key>BulkheadMustBeCentered</Key>
+      <Value>Ein &lt;color=green&gt;Crew-Schott&lt;/color&gt; muss in der mittleren Spalte des &lt;color=green&gt;Rumpfs&lt;/color&gt; platziert werden</Value>
+    </Record>
+    <Record>
+      <Key>UnableToDeploy</Key>
+      <Value>Bereitstellung nicht möglich</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputNetworkInvalid</Key>
+      <Value>&lt;color=yellow&gt;Ausgangs&lt;/color&gt;-Netzwerk ist ungültig</Value>
+    </Record>
+    <Record>
+      <Key>RocketLowOrbit</Key>
+      <Value>Niedriger Orbit</Value>
+    </Record>
+    <Record>
+      <Key>RocketActionDeploying</Key>
+      <Value>Wird bereitgestellt</Value>
+    </Record>
+    <Record>
+      <Key>DeviceNetworkInvalidSpecified</Key>
+      <Value>&lt;color=yellow&gt;{LOCAL:NETWORK}&lt;/color&gt;-Netzwerk ist ungültig</Value>
+    </Record>
+    <Record>
+      <Key>OrSubstitute</Key>
+      <Value> oder {LOCAL:Value}</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToEat</Key>
+      <Value>&lt;color=green&gt;Hunger&lt;/color&gt; ist deaktiviert</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToDrink</Key>
+      <Value>&lt;color=green&gt;Durst&lt;/color&gt; ist deaktiviert</Value>
+    </Record>
+    <Record>
+      <Key>PylonLink</Key>
+      <Value>Verbinden</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartLink</Key>
+      <Value>Verbindung starten</Value>
+    </Record>
+    <Record>
+      <Key>PylonCompleteLink</Key>
+      <Value>Verbindung abschließen - {LOCAL:Quantity} Kabel</Value>
+    </Record>
+    <Record>
+      <Key>PylonUnlink</Key>
+      <Value>Verbindung trennen</Value>
+    </Record>
+    <Record>
+      <Key>ConnectionLimitReached</Key>
+      <Value>Verbindungslimit erreicht</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartNodeTooFar</Key>
+      <Value>Startknoten ist zu weit entfernt</Value>
+    </Record>
+    <Record>
+      <Key>PylonNeedCablesToLink</Key>
+      <Value>Du benötigst {LOCAL:Quantity} Kabel, um die Verbindung abzuschließen</Value>
+    </Record>
+    <Record>
+      <Key>PylonCantConnect</Key>
+      <Value>Verbindung nicht möglich</Value>
+    </Record>
+    <Record>
+      <Key>PylonTerminusNeedsPylon</Key>
+      <Value>Endpunkte müssen über einen Pylon verbunden werden</Value>
+    </Record>
+    <Record>
+      <Key>PylonPathObstructed</Key>
+      <Value>Kabelpfad ist blockiert</Value>
+    </Record>
+    <Record>
+      <Key>PylonNoConnectionsToUnlink</Key>
+      <Value>Keine Verbindungen zum Trennen vorhanden</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTarget</Key>
+      <Value>Kein Ziel</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetLocked</Key>
+      <Value>Zum Ändern des Ziels ausschalten</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTargetsAvailable</Key>
+      <Value>Keine verfügbaren Pylone als Ziel</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNeedsTarget</Key>
+      <Value>Wähle zuerst ein Ziel aus</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetUnavailable</Key>
+      <Value>{LOCAL:Name} ist nicht verfügbar</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonOrbitOnly</Key>
+      <Value>Kann nur im Orbit gebaut werden</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonGroundOnly</Key>
+      <Value>Kann nicht im Orbit gebaut werden</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNotInRocket</Key>
+      <Value>Kann nicht innerhalb einer Rakete gebaut werden</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlocked</Key>
+      <Value>Pfad des Mikrowellen-Pylons ist blockiert durch {LOCAL:Name}</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlockedTerrain</Key>
+      <Value>Pfad des Mikrowellen-Pylons ist durch Gelände blockiert</Value>
     </Record>
   </GameStrings>
   <GameTip />

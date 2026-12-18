@@ -2,22 +2,794 @@
     "File": "english.xml",
     "MissingInDe": [
         {
+            "Section": "Things",
+            "Key": "StructureForge",
+            "Value": "Schmiede",
+            "Description": "Die Schmiede benötigt eine Schwerelosigkeits-Umgebung (Zero-G). Sie verdoppelt die Effizienz (2x) bei der Herstellung von Superlegierungen, wenn die Schmiedeschritte korrekt befolgt werden. Sobald die Schmiede den richtigen Temperatur- und Druckbereich für die Legierung erreicht hat, ziehe den Fortschrittshebel. Danach zeigen die Anzeigen für Temperatur und Druck das nächste Schmiedeziel an. Bringe die Schmiede auf diesen Wert und ziehe den Fortschrittshebel erneut, um den nächsten Schritt auszulösen. Sind alle Schritte erfüllt, leuchten die vier Kontrollleuchten blau und die 2x-Ausgangseffizienz wird angewendet. Verlässt man das Temperatur- oder Druckfenster der Legierung, wird der Schmiedevorgang zurückgesetzt.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ItemKitForge",
+            "Value": "Bausatz (Schmiede)",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "StructureLargePayloadBay",
+            "Value": "Orbitale Nutzlastbucht",
+            "Description": "Die {THING:StructureLargePayloadBay} dient als Befestigungspunkt für den {THING:DynamicPayloadDeliveryContainer}. Verwende den {THING:ItemWrench}, um den {THING:DynamicPayloadDeliveryContainer} im Nutzlast-Slot zu befestigen. Stelle den Abwurfort über die Räder für die Logikvariablen PositionX und PositionZ am Gerät ein. Nutze den Abwurf-Hebel (Öffnen), um den {THING:DynamicPayloadDeliveryContainer} zum Zielort zu starten. Der {THING:DynamicPayloadDeliveryContainer} muss vor dem Start zugeschweißt sein.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ItemKitLargePayloadBay",
+            "Value": "Bausatz (Orbitale Nutzlastbucht)",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ItemKitCrewModule",
+            "Value": "Bausatz (Crew-Modul)",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ItemKitPylonMicrowaveOrbital",
+            "Value": "Bausatz (Orbitaler Mikrowellen-Pylon)",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "StructurePowerPylonMicrowaveOrbital",
+            "Value": "Orbitaler Mikrowellen-Pylon",
+            "Description": "Mikrowellen-Pylone dienen zur Übertragung von Strom und Daten zwischen einer Bodenstation und einer Orbitalstation. Wie Strom-Pylone überbrücken und verbinden sie zwei Kabelnetzwerke, sodass du mit deiner Orbitalstation kommunizieren oder überschüssigen Solarstrom aus dem Orbit zum Boden übertragen kannst. Ein orbitaler Mikrowellen-Pylon kann nur im niedrigen Orbit gebaut werden, verbindet sich mit einem {THING:StructurePowerPylonMicrowaveGround} und benötigt freie Sicht zum Boden. Stelle das Ziel mit der Schraube ein und ziehe dann den Hebel, um die Verbindung zu aktivieren. Das Ausschalten eines Pylons oder das Blockieren der Sichtlinie unterbricht die Verbindung. Das Ziel kann nicht geändert werden, solange der Pylon eingeschaltet ist.\n      ",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "StructurePowerPylonMicrowaveGround",
+            "Value": "Boden-Mikrowellen-Pylon",
+            "Description": "Mikrowellen-Pylone dienen zur Übertragung von Strom und Daten zwischen einer Bodenstation und einer Orbitalstation. Wie Strom-Pylone überbrücken und verbinden sie zwei Kabelnetzwerke, sodass du mit deiner Orbitalstation kommunizieren oder überschüssigen Solarstrom aus dem Orbit zum Boden übertragen kannst. Der Boden-Mikrowellen-Pylon wird auf der Oberfläche gebaut, verbindet sich mit einem {THING:StructurePowerPylonMicrowaveOrbital} und benötigt freie Sicht zum Himmel. Stelle das Ziel mit der Schraube ein und ziehe dann den Hebel, um die Verbindung zu aktivieren. Das Ausschalten eines Pylons oder das Blockieren der Sichtlinie unterbricht die Verbindung. Das Ziel kann nicht geändert werden, solange der Pylon eingeschaltet ist.\n      ",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
             "Section": "GameStrings",
-            "Key": "RocketDeployFailNoPayload",
-            "Value": "Keine Nutzlast zum Absetzen vorhanden",
+            "Key": "PayloadWeldToOpenClose",
+            "Value": "Schweißgerät zum Öffnen/Schließen erforderlich",
             "Description": null,
             "Unit": null,
             "RecordTag": "Record"
         },
         {
             "Section": "GameStrings",
-            "Key": "ConstructionBlockedByDynamic",
-            "Value": "Bau durch {LOCAL:Thing} blockiert",
+            "Key": "PayloadBayPayloadNotSealed",
+            "Value": "Nutzlast muss zugeschweißt sein",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PayloadBayDropPathBlocked",
+            "Value": "Abwurfweg ist blockiert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PayloadBayReady",
+            "Value": "Bereit zum Abwurf",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PayloadBayDeploying",
+            "Value": "Wird abgeworfen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PayloadBayTargetX",
+            "Value": "Ziel X <color=green>{0} m</color>",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PayloadBayTargetZ",
+            "Value": "Ziel Z <color=green>{0} m</color>",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CrewChairHeading",
+            "Value": "Bildschirmverbindung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CrewChairDescription",
+            "Value": "Aktuell verbunden mit {LOCAL:Thing}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicTypeCurrentNodeType",
+            "Value": "Gibt den NodeType als Ganzzahl für den aktuellen Standort einer Rakete zurück",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicTypeTargetNodeType",
+            "Value": "Gibt den NodeType als Ganzzahl für den Zielort einer Rakete zurück",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicTypeEnergyConvected",
+            "Value": "Die beim letzten Atmosphären-Tick durch Konvektion mit der Umgebung ausgetauschte Energie in Joule. Positive Werte entziehen der internen Atmosphäre Wärme (Kühlung); negative Werte führen Wärme zu.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicTypeEnergyRadiated",
+            "Value": "Die beim letzten Atmosphären-Tick an die Umgebung abgestrahlte Energie in Joule, abzüglich solarer Erwärmung. Positive Werte entziehen der internen Atmosphäre Wärme (Kühlung); negative Werte führen Wärme zu.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "Inject",
+            "Value": "Injizieren",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ForceDefecate",
+            "Value": "Entleerung erzwingen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "GForce",
+            "Value": "G-Kraft",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "BreathingEfficiency",
+            "Value": "Atmung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "UndergoingAcceleration",
+            "Value": "Starke Beschleunigung aktiv.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MedicalEffectsDescription",
+            "Value": "Effekte wurden künstlich herbeigeführt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CryoStatusHeading",
+            "Value": "Status",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "HealingHeading",
+            "Value": "Medizinisch induzierte Heilung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CryogenicHealingHeading",
+            "Value": "Kryogene Heilung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "StimulantHeading",
+            "Value": "Medizinisch induziertes Stimulans",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LifeSuspendedHeader",
+            "Value": "Vitalfunktionen pausiert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LifeSuspendedDescription",
+            "Value": "Stoffwechselprozesse sind ausgesetzt.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "StunnedHeading",
+            "Value": "Medizinisch induzierte Betäubung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "SanitationDescription",
+            "Value": "Du musst bald auf die Toilette – suche eine <color=yellow>Toilette</color>\noder nutze einen <color=yellow>Abfallbeutel</color>, sonst könntest du deinen <color=yellow>Anzug</color> verschmutzen.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "SoiledHeading",
+            "Value": "Verschmutzte Umgebung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "SoiledDescription",
+            "Value": "Die aktuelle Umgebung setzt dich <color=orange>verunreinigtem Wasser</color> aus.\nEntferne dich oder spüle deinen <color=yellow>Anzug</color> aus, um es zu beseitigen.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "SanitationPacketFull",
+            "Value": "{LOCAL:Thing} ist voll",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DefecateSuitFail",
+            "Value": "Fehlgeschlagen: Anzug wird getragen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DefecateNeedFail",
+            "Value": "Fehlgeschlagen: Kein Bedürfnis",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DefecatePacketFull",
+            "Value": "Fehlgeschlagen: Beutel voll",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DifficultyCannotDefecateThroughSuit",
+            "Value": "<color=yellow>Verrichten der Notdurft</color> durch einen <color=white>Anzug</color> ist <color=red>deaktiviert</color>",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "GravityDescription",
+            "Value": "Die auf die Rakete wirkende Gravitationsbeschleunigung in m/s.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionHealthDamage",
+            "Value": "Der gesamte Gesundheitsschaden der Entität",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionStunDamage",
+            "Value": "Die Höhe des Betäubungsschadens der Entität",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionDispense",
+            "Value": "Das Gerät gibt einmalig etwas aus; wird im Logikmodus für Exportgeräte genutzt.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionDispenseSlot",
+            "Value": "Auf den Index eines gelagerten Gegenstands setzen, um diesen einmalig auszugeben. Danach wird der Wert auf -1 zurückgesetzt. -1 bedeutet Leerlauf.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionSettingInput2",
+            "Value": "Die Einstellung für Eingang 2.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionSettingOutput2",
+            "Value": "Die Einstellung für Ausgang 2.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LogicDescriptionAdvance",
+            "Value": "Auf 1 setzen, um den Fortschrittshebel zu ziehen und den Prozess in die nächste Stufe zu bewegen.",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ForgeRequiresZeroGravity",
+            "Value": "Benötigt Schwerelosigkeit für den Betrieb",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ForgeAdvance",
+            "Value": "Weiter",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ForgeTargetTemperature",
+            "Value": "Temperatur {LOCAL:Current} Ziel {LOCAL:Min} - {LOCAL:Max}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ForgeTargetPressure",
+            "Value": "Druck {LOCAL:Current} Ziel {LOCAL:Min} - {LOCAL:Max}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DeviceOutputCrewModule",
+            "Value": "Wird <color=white>ausgegeben</color> in {LOCAL:Thing}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CableRunTooLong",
+            "Value": "Kabelstrecke ist zu lang",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CableRunNoValidTarget",
+            "Value": "Kein gültiges Ziel für die Kabelstrecke",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CableRunNotEnoughCable",
+            "Value": "Nicht genug <color=green>{LOCAL:Coil}</color> (<color=yellow>{LOCAL:Count}</color>) für diese Strecke",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CableRunLength",
+            "Value": "Platziere <color=yellow>{LOCAL:Count}</color> x {LOCAL:Cable} (kostet <color=yellow>{LOCAL:Cost}</color> x <color=green>{LOCAL:Coil}</color>)",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "LoadingScreenDeserializingPylons",
+            "Value": "Lade Pylone...",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "CableRunNoCoil",
+            "Value": "Keine Kabelspule zum Verlegen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "BulkheadMustBeCentered",
+            "Value": "Ein <color=green>Crew-Schott</color> muss in der mittleren Spalte des <color=green>Rumpfs</color> platziert werden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "UnableToDeploy",
+            "Value": "Bereitstellung nicht möglich",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DeviceOutputNetworkInvalid",
+            "Value": "<color=yellow>Ausgangs</color>-Netzwerk ist ungültig",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "RocketLowOrbit",
+            "Value": "Niedriger Orbit",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "RocketActionDeploying",
+            "Value": "Wird bereitgestellt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "DeviceNetworkInvalidSpecified",
+            "Value": "<color=yellow>{LOCAL:NETWORK}</color>-Netzwerk ist ungültig",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "OrSubstitute",
+            "Value": " oder {LOCAL:Value}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "NoNeedToEat",
+            "Value": "<color=green>Hunger</color> ist deaktiviert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "NoNeedToDrink",
+            "Value": "<color=green>Durst</color> ist deaktiviert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonLink",
+            "Value": "Verbinden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonStartLink",
+            "Value": "Verbindung starten",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonCompleteLink",
+            "Value": "Verbindung abschließen - {LOCAL:Quantity} Kabel",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonUnlink",
+            "Value": "Verbindung trennen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "ConnectionLimitReached",
+            "Value": "Verbindungslimit erreicht",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonStartNodeTooFar",
+            "Value": "Startknoten ist zu weit entfernt",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonNeedCablesToLink",
+            "Value": "Du benötigst {LOCAL:Quantity} Kabel, um die Verbindung abzuschließen",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonCantConnect",
+            "Value": "Verbindung nicht möglich",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonTerminusNeedsPylon",
+            "Value": "Endpunkte müssen über einen Pylon verbunden werden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonPathObstructed",
+            "Value": "Kabelpfad ist blockiert",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "PylonNoConnectionsToUnlink",
+            "Value": "Keine Verbindungen zum Trennen vorhanden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonNoTarget",
+            "Value": "Kein Ziel",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonTargetLocked",
+            "Value": "Zum Ändern des Ziels ausschalten",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonNoTargetsAvailable",
+            "Value": "Keine verfügbaren Pylone als Ziel",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonNeedsTarget",
+            "Value": "Wähle zuerst ein Ziel aus",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonTargetUnavailable",
+            "Value": "{LOCAL:Name} ist nicht verfügbar",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonOrbitOnly",
+            "Value": "Kann nur im Orbit gebaut werden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonGroundOnly",
+            "Value": "Kann nicht im Orbit gebaut werden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonNotInRocket",
+            "Value": "Kann nicht innerhalb einer Rakete gebaut werden",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonPathBlocked",
+            "Value": "Pfad des Mikrowellen-Pylons ist blockiert durch {LOCAL:Name}",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        },
+        {
+            "Section": "GameStrings",
+            "Key": "MicrowavePylonPathBlockedTerrain",
+            "Value": "Pfad des Mikrowellen-Pylons ist durch Gelände blockiert",
             "Description": null,
             "Unit": null,
             "RecordTag": "Record"
         }
     ],
-    "ModifiedInEn": [],
-    "ObsoleteInDe": []
+    "ModifiedInEn": [
+        {
+            "Section": "Things",
+            "Key": "DynamicPayloadDeliveryContainer",
+            "OldEnValue": "Payload Delivery Container",
+            "NewEnValue": "Payload Delivery Container",
+            "OldEnDesc": "When attached to a {THING:StructureRocketLargePayloadBay} the {THING:DynamicPayloadDeliveryContainer} can be deployed in Low Orbit to drop supplies to any location on the map.",
+            "NewEnDesc": "When attached to a {THING:StructureRocketLargePayloadBay} or {THING:StructureLargePayloadBay} the {THING:DynamicPayloadDeliveryContainer} can be deployed in Low Orbit to drop supplies to any location on the map. To attach it into the bay use the {THING:ItemWrench}.",
+            "CurrentDeValue": "Nutzlast-Liefercontainer",
+            "CurrentDeDesc": "Wenn er an einer {THING:StructureRocketLargePayloadBay} oder {THING:StructureLargePayloadBay} befestigt ist, kann der {THING:DynamicPayloadDeliveryContainer} im niedrigen Orbit abgeworfen werden, um Vorräte an jeden Ort auf der Karte zu liefern. Verwende den {THING:ItemWrench}, um ihn in der Bucht zu befestigen."
+        }
+    ],
+    "ObsoleteInDe": [
+        {
+            "Section": "Things",
+            "Key": "ItemWreckageArcFurnace",
+            "Value": "Lichtbogenofen-Wrack",
+            "Description": "Überreste eines zerstörten Lichtbogenofens. Kann mit einem Winkelschleifer zerlegt werden.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ItemWreckageSteelCornerSmall",
+            "Value": "Kleines Stahl-Eckenwrack",
+            "Description": "Verbogene Stahlträger-Überreste einer kleinen Eckstruktur.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "ShuttlecraftMkII",
+            "Value": "Shuttle Mk II",
+            "Description": "Verbesserter orbitaler Zubringer für Personal und Fracht.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "StructureCrewUmbilicalDoor",
+            "Value": "Crew-Versorgungsschleusentür",
+            "Description": "Druckdichte Verbindungstür für Versorgungstunnel und Andockmodule.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Things",
+            "Key": "StructureGeyser",
+            "Value": "Geysir",
+            "Description": "Natürliche geologische Austrittsöffnung für unter Druck stehende Gase oder Dämpfe.",
+            "Unit": null,
+            "RecordTag": "RecordThing"
+        },
+        {
+            "Section": "Interface",
+            "Key": "Item Label",
+            "Value": "Gegenstandsbezeichnung",
+            "Description": null,
+            "Unit": null,
+            "RecordTag": "Record"
+        }
+    ]
 }

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Code>DE</Code>
   <HelpPage>
@@ -287,52 +287,30 @@
       <Key>AutomatedRocketPage</Key>
       <Title>Raketen</Title>
       <DisplayFilter>Guides</DisplayFilter>
-      <Title>Automatisierte Raketenmodule (A.R.M.)</Title>
-      <Text>"Automatisierte Raketen sind unbemannte Fahrzeuge, die außerhalb der Welten entsandt werden können, um eine Reihe von Rohstoffen zu holen. Die Rakete kann von {LINK:LogicUnitPage;logic} oder {LINK:LogicUnitPage;IC} oder einer Mischung aus diesen Systemen gesteuert werden.
+      <Text>
+Raketenteile werden im {THING:StructureRocketManufactory} gedruckt.
 
-        Nach dem Start suchen die automatischen Raketen nach Planeten oder Asteroiden mit abbaubaren Rohstoffen, je nachdem, mit welchen MODULEN sie gebaut wurden. Die Raketen können so programmiert werden, dass sie alle verfügbaren Rohstoffe abbauen und dann zu einem anderen Planeten fliegen oder nach Hause zurückkehren. Ihre Reichweite - und damit die Menge an Rohstoffen, die sie abbauen können - hängt von ihrem verfügbaren Treibstoff ab. Wenn ihnen der Treibstoff ausgeht, sind sie für immer in den Weiten des Alls verloren.
+{THING:StructureFuselageTypeA1} muss auf einer {THING:StructureLaunchMount} gebaut werden. Ein {THING:StructureGovernedGasEngine} muss in einer {THING:StructureEngineMountTypeA1} platziert werden.
 
+Versorgungsleitungen (Umbilicals) werden am {THING:StructureRocketTower} angebracht und verbinden {THING:StructureGasUmbilicalMale} mit {THING:StructureGasUmbilicalFemale} im Inneren der Rakete.
 
-        {HEADER:MODULES}
-        Das automatisierte Raketensystem besteht aus vier grundlegenden Modulen sowie einem Triebwerk und einem oder mehreren Treibstofftanks:
+Ein {THING:StructureComputer} mit dem {THING:MotherboardRockets} stellt eine Benutzeroberfläche zur Steuerung der Rakete bereit.
 
-        * AUTOMATISIERUNGSMODUL - das {THING:StructureModularRocketAutomation} ist das Steuerungssystem, das Daten an die verschiedenen Module weitergibt.
+Ein Paar Datenverbindungen (Datalinks) wird verwendet, um einen planetenseitigen {THING:StructureLogicRocketUplink} und einen raketenseitigen {THING:StructureLogicRocketDownlink} zu erstellen, der mit dem {THING:StructureComputer} verbunden werden muss.
 
-        * ABBAUMODUL - dieses Modul führt den Abbau durch. Derzeit sind dies {THING:StructureRocketModuleMiningOre}, {THING:StructureModularRocketIceMining}, {THING:StructureRocketModuleMiningJunk} und {THING:StructureModularRocketGasMining}.
+Eine {THING:StructureRocketAvionics} sollte in der Rakete platziert werden, um als Hauptsteuerung der Rakete zu fungieren.
 
-        * KOPPLER - verbindet Bergbaumodule mit Lagermodulen, indem es Material von einem zum anderen weiterleitet. Der {THING:StructureModularRocketCouplingDown} übergibt Rohstoffe an ein Lagermodul UNTER ihm. Die {THING:StructureModularRocketCouplingUp} übergibt Rohstoffe an ein Lagermodul ÜBER der Rakete. Ohne dieses Element wird die Rakete keine Rohstoffe sammeln.
+Auf dem Kartenbildschirm des {THING:MotherboardRockets} kannst du das Ziel der Rakete festlegen.
 
-        * LAGERMODUL - dieses Modul erhält Rohstoffe von einem Bergbaumodul über einen Koppler und lagert sie, bis die Rakete zurückkehrt. Dazu gehören derzeit {THING:StructureRocketModuleSilo} für Erze und {THING:StructureModularRocketFueltank01} für Gas. Lagermodule können mit einem {LINK:ImportExportPage;chute network} verbunden werden, sind aber standardmäßig geschlossen. Benutze {LINK:LogicUnitPage;logic}, um sie auf 'offen' zu setzen.
+Wenn du die Rakete ohne festgelegtes Ziel zündest, kannst du Leistung und Treibstoffverbrauch anzeigen lassen, ohne die Rakete zu starten.
 
+Rechne je nach Raketengröße mit 5–20 kmol Treibstoff pro Flug.
 
-        {HEADER: LAUNCH CONDITIONS}
-        * ENERGIE - alle Module der Rakete müssen mit Energie versorgt werden. Beachte, dass die Module standardmäßig 'An' sind, aber mit {LINK:LogicUnitPage;logic} Verbindungen aus- und eingeschaltet werden können.
+Ein {THING:StructureRocketScanner} wird verwendet, um unbekannte Orte zu kartieren und abbaubare Asteroiden zu entdecken.
 
-        * TANK - die Rakete muss mindestens einen Treibstofftank und ausreichend Treibstoff für den Start haben (mindestens 500 Mol). Beachte, dass die Rakete auch 500 Mol für die Landung benötigt UND während der Reisephase 5 Mol pro Tick verbraucht.
-
-        * AUFBAU - Die Rakete muss korrekt zusammengebaut werden (siehe MODULE oben)
-
-        * PROGRAMMIERUNG - Die Rakete wird durch das {LINK:LogicUnitPage;IC-System} gesteuert (siehe unten)
-
-
-        {HEADER:ROCKET MODES}
-        Der Modus der Rakete wird über den Wert "activate" des Geräts eingestellt. Der Modus bestimmt das aktuelle Verhalten:
-
-        0: Leerlauf (an der Basis)
-        1: Starten
-        2: Unterwegs
-        3: Angekommen
-        4: Leerlauf am Zielort (bereit, Bergbaumodule zu aktivieren).
-        5: Auf dem Heimweg
-        6: Zurückgekehrt
-        7: Verloren
-
-
-        {HEADER:EINZIGARTIGE RAKETENBEFEHLE}
-        * TREIBSTOFF IM TANK VEBLEIBEND - Zeigt den verbleibenden Treibstoff im Tank deiner Rakete an.
-        * TREIBSTOFF RÜCKKEHRKOSTEN - Zeigt die Treibstoffkosten für die Rückkehr der Rakete zu deiner aktuellen Welt an.
-        * ROCKET MODE - Liefert den aktuellen Wert für den Raketenmodus (0-7).
-        * SAMMELBARE GÜTER - Gibt 0 oder 1 zurück, je nachdem, ob das aktuelle Raketensystem die Möglichkeit hat, Rohstoffe auf dem Planeten zu sammeln oder nicht."</Text>
+Komplexere Raketen können {THING:StructureRocketMiner} und {THING:StructureCargoStorageSmall} nutzen.
+{LIST_OF_ROCKET}
+      </Text>
     </StationpediaPage>
     <StationpediaPage>
       <Key>FoodPage</Key>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>Deutsch</Name>
   <Code>DE</Code>
@@ -10,23 +10,23 @@
     </Record>
     <Record>
       <Key>StatusIconToxinDesc</Key>
-      <Value>Aktuelles Toxizitätslevel</Value>
+      <Value>Aktueller Giftstoffwert</Value>
     </Record>
     <Record>
       <Key>StatusIconToxinWarning</Key>
-      <Value>Beachtung erforderlich</Value>
+      <Value>Toxine-Warnung</Value>
     </Record>
     <Record>
       <Key>StatusIconToxinCritical</Key>
-      <Value>In kritischem Zustand</Value>
+      <Value>Toxine kritisch</Value>
     </Record>
-	<Record>
+    <Record>
       <Key>StatusIconToxinDescription</Key>
       <Value>Giftige Gase in der Umgebung erkannt.</Value>
     </Record>
     <Record>
       <Key>StatusIconHydrationDesc</Key>
-      <Value>Hydrierung ist niedrig</Value>
+      <Value>Hydrierung niedrig</Value>
     </Record>
     <Record>
       <Key>StatusIconHydrationKey</Key>
@@ -34,7 +34,7 @@
     </Record>
     <Record>
       <Key>HydrationCaution</Key>
-      <Value>Warnung: Hydrierung</Value>
+      <Value>Hydrierung-Warnung</Value>
     </Record>
     <Record>
       <Key>HydrationCritical</Key>
@@ -42,63 +42,67 @@
     </Record>
     <Record>
       <Key>StatusIconOxygenName</Key>
-      <Value>Sauerstoffversorgung</Value>
+      <Value>Sauerstoff</Value>
+    </Record>
+    <Record>
+      <Key>StatusIconAirTankDesc</Key>
+      <Value>Aktuelle Lufttank-Kapazität</Value>
     </Record>
     <Record>
       <Key>StatusIconOxygenDesc</Key>
-      <Value>Die Atmosphäre, die du atmest, verursacht Lungenschäden.</Value>
+      <Value>Atemluft verursacht Lungenschäden</Value>
     </Record>
     <Record>
       <Key>StatusIconOxygenWarning</Key>
-      <Value>Anzugtank wird leer, Beachtung erforderlich</Value>
+      <Value>Sauerstoff niedrig</Value>
     </Record>
     <Record>
       <Key>StatusIconOxyegnCritical</Key>
-      <Value>Anzugtank kritisch, Sauerstofftank ersetzen</Value>
+      <Value>Sauerstoff kritisch</Value>
     </Record>
     <Record>
       <Key>StatusIconPressureName</Key>
-      <Value>Innendruck</Value>
+      <Value>Druck</Value>
     </Record>
     <Record>
       <Key>StatusIconPressureDesc</Key>
-      <Value>Aktueller Druck, Anzugdruck prüfen</Value>
+      <Value>Aktueller Umgebungs- oder Anzugdruck</Value>
     </Record>
     <Record>
       <Key>StatusIconPressureWarning</Key>
-      <Value>Anzugdruck ist niedrig</Value>
+      <Value>Druck-Warnung</Value>
     </Record>
     <Record>
       <Key>StatusIconPressureCritical</Key>
-      <Value>Anzugdruck ist kritisch niedrig</Value>
+      <Value>Druck kritisch</Value>
     </Record>
     <Record>
       <Key>StatusIconTemperatureName</Key>
-      <Value>Innentemperatur</Value>
+      <Value>Temperatur</Value>
     </Record>
     <Record>
       <Key>StatusIconTemperatureDesc</Key>
-      <Value>Aktuelle Temperatur im Anzug</Value>
+      <Value>Aktuelle Temperatur</Value>
     </Record>
     <Record>
       <Key>StatusIconTempuratureWarning</Key>
-      <Value>Zeigt aktuelles Toxizitätslevel</Value>
+      <Value>Temperatur-Warnung</Value>
     </Record>
     <Record>
       <Key>StatusIconTempuratureCritical</Key>
-      <Value>Zeigt aktuelles Toxizitätslevel</Value>
+      <Value>Temperatur kritisch</Value>
     </Record>
     <Record>
       <Key>StatusIconLeakingName</Key>
-      <Value>Anzug ist undicht</Value>
+      <Value>Undichtigkeit</Value>
     </Record>
     <Record>
       <Key>StatusIconPowerName</Key>
-      <Value>Stromversorgung des Anzugs</Value>
+      <Value>Energie</Value>
     </Record>
     <Record>
       <Key>StatusIconPowerDesc</Key>
-      <Value>Energie wird knapp</Value>
+      <Value>Energie niedrig</Value>
     </Record>
     <Record>
       <Key>StatusIconGravityName</Key>
@@ -114,31 +118,31 @@
     </Record>
     <Record>
       <Key>StatusIconLightName</Key>
-      <Value>Helmlampe umschalten</Value>
+      <Value>Lampe umschalten</Value>
     </Record>
     <Record>
       <Key>StatusIconInternalsName</Key>
-      <Value>Helm öffnen/schließen umschalten</Value>
+      <Value>Helm öffnen/schließen</Value>
     </Record>
     <Record>
       <Key>StatusIconHandPowerName</Key>
-      <Value>Gegenstand in der Hand ein/aus umschalten</Value>
+      <Value>Gegenstand in Hand ein/aus</Value>
     </Record>
     <Record>
       <Key>StatusIconInSlotName</Key>
-      <Value>Du befindest dich in einem Slot</Value>
+      <Value>In einem Slot</Value>
     </Record>
     <Record>
       <Key>StatusIconHungerName</Key>
-      <Value>Aktueller Hunger</Value>
+      <Value>Hunger</Value>
     </Record>
     <Record>
       <Key>StatusIconStunName</Key>
-      <Value>Betäubung in Prozent</Value>
+      <Value>Betäubung</Value>
     </Record>
     <Record>
       <Key>StatusIconAirTankName</Key>
-      <Value>Aktuelle Lufttank-Kapazität</Value>
+      <Value>Lufttank</Value>
     </Record>
     <Record>
       <Key>StatusIconJetpackWarningName</Key>
@@ -146,15 +150,15 @@
     </Record>
     <Record>
       <Key>StatusIconJetpackWarningDesc</Key>
-      <Value>Treibmittel wird knapp</Value>
+      <Value>Treibmittel niedrig</Value>
     </Record>
     <Record>
       <Key>StatusIconFilterName</Key>
-      <Value>Filter-Kapazität</Value>
+      <Value>Filter</Value>
     </Record>
     <Record>
       <Key>StatusIconWasteName</Key>
-      <Value>Abfall-Kapazität</Value>
+      <Value>Abfalltank</Value>
     </Record>
     <Record>
       <Key>StatusIconWasteDesc</Key>
@@ -162,15 +166,15 @@
     </Record>
     <Record>
       <Key>StatusIconHealthName</Key>
-      <Value>Aktuelle Gesundheit</Value>
+      <Value>Gesundheit</Value>
     </Record>
     <Record>
       <Key>StatusIconHealthDesc</Key>
-      <Value>Gesundheit ist niedrig</Value>
+      <Value>Gesundheit niedrig</Value>
     </Record>
     <Record>
       <Key>StatusIconHydrationName</Key>
-      <Value>Aktuelle Hydrierung</Value>
+      <Value>Hydrierung</Value>
     </Record>
     <Record>
       <Key>StatusIconUnconsciousName</Key>
@@ -178,11 +182,11 @@
     </Record>
     <Record>
       <Key>StatusIconMoodName</Key>
-      <Value>Aktuelle Stimmung</Value>
+      <Value>Stimmung</Value>
     </Record>
     <Record>
       <Key>StatusIconHygieneName</Key>
-      <Value>Aktuelle Hygiene</Value>
+      <Value>Hygiene</Value>
     </Record>
     <Record>
       <Key>DeconstructCanisterFull</Key>
@@ -202,19 +206,19 @@
     </Record>
     <Record>
       <Key>StatusIconRespawnStressDesc</Key>
-      <Value>Beeinflusst Aktionsgeschwindigkeit</Value>
+      <Value>Verringert Aktionsgeschwindigkeit</Value>
     </Record>
     <Record>
       <Key>StatusIconCoolantName</Key>
-      <Value>Kühlmitteltank-Temperatur</Value>
+      <Value>Kühlmitteltemperatur</Value>
     </Record>
     <Record>
       <Key>StatusIconCoolantDesc</Key>
-      <Value>Kühlmitteltemperatur ist zu hoch</Value>
+      <Value>Kühlmittel zu heiß</Value>
     </Record>
     <Record>
       <Key>StatusIconGravityDesc</Key>
-      <Value>Erlebt derzeit Schwerelosigkeit</Value>
+      <Value>Derzeit schwerelos</Value>
     </Record>
     <Record>
       <Key>StatusIconAccelerationName</Key>
@@ -222,71 +226,7 @@
     </Record>
     <Record>
       <Key>StatusIconAccelerationDesc</Key>
-      <Value>Ist übermäßigen G-Kräften ausgesetzt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconSanitationName</Key>
-      <Value>Hygienebedürfnis</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconSoiledName</Key>
-      <Value>Verschmutzt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconHealingName</Key>
-      <Value>Heilung</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconStimulantName</Key>
-      <Value>Stimulans</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconStunNotice</Key>
-      <Value>Betäubt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconGravityDesc</Key>
-      <Value>Erlebt derzeit Schwerelosigkeit</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconAccelerationName</Key>
-      <Value>Beschleunigung</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconAccelerationDesc</Key>
-      <Value>Ist übermäßigen G-Kräften ausgesetzt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconSanitationName</Key>
-      <Value>Hygienebedürfnis</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconSoiledName</Key>
-      <Value>Verschmutzt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconHealingName</Key>
-      <Value>Heilung</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconStimulantName</Key>
-      <Value>Stimulans</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconStunNotice</Key>
-      <Value>Betäubt</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconGravityDesc</Key>
-      <Value>Erlebt derzeit Schwerelosigkeit</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconAccelerationName</Key>
-      <Value>Beschleunigung</Value>
-    </Record>
-    <Record>
-      <Key>StatusIconAccelerationDesc</Key>
-      <Value>Ist übermäßigen G-Kräften ausgesetzt</Value>
+      <Value>Hohe G-Kräfte</Value>
     </Record>
     <Record>
       <Key>StatusIconSanitationName</Key>

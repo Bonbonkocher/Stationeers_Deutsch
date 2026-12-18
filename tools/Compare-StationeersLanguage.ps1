@@ -35,15 +35,15 @@ function Parse-StationeersXml {
 	$data = [ordered]@{}
 
     foreach ($section in $xml.Language.ChildNodes) {
-        if ($section.NodeType -ne 'Element' -or$section.Name -in @('Name', 'Code', 'Font')) {
+        if ($section.NodeType -ne 'Element' -or $section.Name -in @('Name', 'Code', 'Font')) {
             continue
         }
 
-        $sectionName =$section.Name
+        $sectionName = $section.Name
         foreach ($record in $section.ChildNodes) {
             if ($record.NodeType -ne 'Element') { continue }
 
-            $key =$record.Key
+            $key = $record.Key
             if (-not $key) { continue }
 
             $uniqueId = "$sectionName/$key"

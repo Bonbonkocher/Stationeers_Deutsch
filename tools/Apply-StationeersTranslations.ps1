@@ -89,7 +89,11 @@ foreach ($item in $fileMapping) {
                 }
                 if ($entry.CurrentDeDesc) {
                     $descNode = $recordNode.SelectSingleNode("Description")
-                    if ($descNode) { $descNode.InnerText = $entry.CurrentDeDesc }
+                    if (-not $descNode) {
+                        $descNode = $xml.CreateElement("Description")
+                        $recordNode.AppendChild($descNode) | Out-Null
+                        }
+                    $descNode.InnerText = $entry.CurrentDeDesc
                 }
                 $updatedCount++
             }

@@ -1,4 +1,4 @@
-﻿<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<Language xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Code>EN</Code>
 <GameTip>
     <String>Drücke {KEY:HelmetSlot}, {KEY:SuitSlot}, {KEY:BackSlot}, {KEY:UniformSlot} oder {KEY:ToolBeltSlot}, um durch Interaktionen und Slots von Ausrüstungsgegenständen zu schalten, die du trägst. Halte die Taste gedrückt, um zwischen diesem Slot und deinen aktiven Händen zu wechseln.</String>

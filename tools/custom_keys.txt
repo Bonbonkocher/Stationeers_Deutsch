@@ -1,2 +1,3 @@
 Interface/StatusIconToxinKey
 ScreenSpaceToolTips/StatusIconToxinDescription
+ScreenSpaceToolTips/StatusIconAirTankDesc

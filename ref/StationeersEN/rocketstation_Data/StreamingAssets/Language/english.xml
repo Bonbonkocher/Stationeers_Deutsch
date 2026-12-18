@@ -4701,6 +4701,16 @@ RobotMode.None = 6 = Automatic assigned state, shows when storage slots are full
       <Description />
     </RecordThing>
     <RecordThing>
+      <Key>StructureForge</Key>
+      <Value>Forge</Value>
+      <Description>The Forge requires a zero-G environment to operate. It increases the efficiency of Super Alloy production by 2x when the forging steps are correctly followed. Once the forge is brought into the correct temperature and pressure range for the alloy, pull the advance lever. Then the temperature and pressure range gauges will show the next forge target. The Forge must be taken to this step and then the Advance Lever must be pulled to trigger the next step. When all steps are met the four indicator lights will turn blue and the 2x output efficiency is applied. Falling outside of the alloys temperature or pressure window will reset the forging process.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitForge</Key>
+      <Value>Kit (Forge)</Value>
+      <Description />
+    </RecordThing>
+    <RecordThing>
       <Key>ItemStelliteIngot</Key>
       <Value>Ingot (Stellite)</Value>
     </RecordThing>
@@ -9663,7 +9673,7 @@ All the rack's pipes must be connected or the unit will show an error state, but
     <RecordThing>
       <Key>DynamicPayloadDeliveryContainer</Key>
       <Value>Payload Delivery Container</Value>
-      <Description>When attached to a {THING:StructureRocketLargePayloadBay} the {THING:DynamicPayloadDeliveryContainer} can be deployed in Low Orbit to drop supplies to any location on the map.</Description>
+      <Description>When attached to a {THING:StructureRocketLargePayloadBay} or {THING:StructureLargePayloadBay} the {THING:DynamicPayloadDeliveryContainer} can be deployed in Low Orbit to drop supplies to any location on the map. To attach it into the bay use the {THING:ItemWrench}.</Description>
     </RecordThing>
     <RecordThing>
       <Key>ItemKitPayloadDeliveryContainer</Key>
@@ -9687,6 +9697,15 @@ All the rack's pipes must be connected or the unit will show an error state, but
     <RecordThing>
       <Key>ItemKitRocketLargePayloadBay</Key>
       <Value>Kit (Payload Bay Large)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructureLargePayloadBay</Key>
+      <Value>Orbital Payload Bay</Value>
+      <Description>The {THING:StructureLargePayloadBay} functions as an attachment point for the {THING:DynamicPayloadDeliveryContainer}. Use the {THING:ItemWrench} to attach the {THING:DynamicPayloadDeliveryContainer} to the payload slot. Set the deploy location by setting the PositionX and PositionZ logic variables on the device using the wheels. Use the Deploy (Open) Lever to launch the {THING:DynamicPayloadDeliveryContainer} to its target location. The {THING:DynamicPayloadDeliveryContainer} must be welded shut before it can be launched.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitLargePayloadBay</Key>
+      <Value>Kit (Orbital Payload Bay)</Value>
     </RecordThing>
     <RecordThing>
       <Key>ItemDefibrillator</Key>
@@ -9721,6 +9740,11 @@ All the rack's pipes must be connected or the unit will show an error state, but
     <RecordThing>
       <Key>ItemKitCrewParts</Key>
       <Value>Kit (Crew Parts)</Value>
+      <Description />
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitCrewModule</Key>
+      <Value>Kit (Crew Module)</Value>
       <Description />
     </RecordThing>
     <RecordThing>
@@ -10229,6 +10253,23 @@ A run can only be as long as the coil loaded in the gun allows; coils on an {THI
 The terminus counts as a length of super heavy cable, so everything reachable through the line becomes one network with everything wired to the terminus.
 
 It has a single node, which takes one run of {THING:ItemCableCoilSuperHeavy}. A terminus cannot link straight to another terminus; the run has to pass through at least one {THING:StructurePowerPylon}.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitPylonMicrowaveOrbital</Key>
+      <Value>Kit (Orbital Microwave Pylon)</Value>
+      <Description></Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveOrbital</Key>
+      <Value>Orbital Microwave Pylon</Value>
+      <Description>Microwave Pylons can be used to move power and data between a ground station and an orbital station. Like the Power Pylons, Microwave Pylons bridge and merge two cable networks, so you can communicate with your orbital station or beam excess solar power from orbit down to the ground. An orbital microwave pylon can only be built in low orbit and links to a {THING:StructurePowerPylonMicrowaveGround}, it must have a clear view of the ground. Use the screw to set the target, then pull the lever to activate the connection. Switching either pylon off, or blocking either pylon's path, breaks the link. The target cannot be changed while the pylon is on.
+      </Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveGround</Key>
+      <Value>Ground Microwave Pylon</Value>
+      <Description>Microwave Pylons can be used to move power and data between a ground station and an orbital station. Like the Power Pylons, Microwave Pylons bridge and merge two cable networks, so you can communicate with your orbital station or beam excess solar power from orbit down to the ground. The Ground microwave pylon is built on the surface and links to a {THING:StructurePowerPylonMicrowaveOrbital}, it must have a clear view of the sky. Use the screw to set the target, then pull the lever to activate the connection. Switching either pylon off, or blocking either pylon's path, breaks the link. The target cannot be changed while the pylon is on.
+      </Description>
     </RecordThing>
   </Things>
   <Slots>
@@ -30590,6 +30631,10 @@ Status: {LOCAL:StatusValue}</Value>
       <Value>The {LOCAL:Item} provide {LOCAL:Power} of power</Value>
     </Record>
     <Record>
+      <Key>PayloadWeldToOpenClose</Key>
+      <Value>Welding tool required to open/close</Value>
+    </Record>
+    <Record>
       <Key>CanReplaceFuselage</Key>
       <Value>Can replace other fuselages when holding a {LOCAL:Tool}</Value>
     </Record>
@@ -30692,6 +30737,30 @@ Status: {LOCAL:StatusValue}</Value>
     <Record>
       <Key>DeviceNoPayload</Key>
       <Value>{LOCAL:Thing} has no payload</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayPayloadNotSealed</Key>
+      <Value>Payload must be welded shut</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDropPathBlocked</Key>
+      <Value>Drop path is blocked</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayReady</Key>
+      <Value>Ready to deploy</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDeploying</Key>
+      <Value>Deploying</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetX</Key>
+      <Value>Target X &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetZ</Key>
+      <Value>Target Z &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
     </Record>
     <Record>
       <Key>EntityStarving</Key>
@@ -31016,6 +31085,312 @@ Status: {LOCAL:StatusValue}</Value>
     <Record>
       <Key>ActionTarget</Key>
       <Value>Target </Value>
+    </Record>
+    <Record>
+      <Key>CrewChairHeading</Key>
+      <Value>Screen Connection</Value>
+    </Record>
+    <Record>
+      <Key>CrewChairDescription</Key>
+      <Value>Currently connected to {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeCurrentNodeType</Key>
+      <Value>Returns the NodeType as an integer for the current location for a Rocket</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeTargetNodeType</Key>
+      <Value>Returns the NodeType as an integer for the target location for a Rocket</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyConvected</Key>
+      <Value>The energy convected with the surroundings on the last atmospheric tick, in Joules. Positive values remove heat from the internal atmosphere (cooling); negative values add heat.</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyRadiated</Key>
+      <Value>The energy radiated to the surroundings on the last atmospheric tick, in Joules, net of solar heating. Positive values remove heat from the internal atmosphere (cooling); negative values add heat.</Value>
+    </Record>
+    <Record>
+      <Key>Inject</Key>
+      <Value>Inject</Value>
+    </Record>
+    <Record>
+      <Key>ForceDefecate</Key>
+      <Value>Force Defecate</Value>
+    </Record>
+    <Record>
+      <Key>GForce</Key>
+      <Value>G-Force</Value>
+    </Record>
+    <Record>
+      <Key>BreathingEfficiency</Key>
+      <Value>Breathing</Value>
+    </Record>
+    <Record>
+      <Key>UndergoingAcceleration</Key>
+      <Value>Undergoing heavy acceleration.</Value>
+    </Record>
+    <Record>
+      <Key>MedicalEffectsDescription</Key>
+      <Value>Effects have been inducted artificially</Value>
+    </Record>
+    <Record>
+      <Key>CryoStatusHeading</Key>
+      <Value>Status</Value>
+    </Record>
+    <Record>
+      <Key>HealingHeading</Key>
+      <Value>Medically Induced Healing</Value>
+    </Record>
+    <Record>
+      <Key>CryogenicHealingHeading</Key>
+      <Value>Cryogenic Healing</Value>
+    </Record>
+    <Record>
+      <Key>StimulantHeading</Key>
+      <Value>Medically Induced Stimulant</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedHeader</Key>
+      <Value>Life Suspended</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedDescription</Key>
+      <Value>Metabolic processes are suspended.</Value>
+    </Record>
+    <Record>
+      <Key>StunnedHeading</Key>
+      <Value>Medically Induced Stun</Value>
+    </Record>
+    <Record>
+      <Key>SanitationDescription</Key>
+      <Value>You need to go to the bathroom soon, find a &lt;color=yellow&gt;toilet&lt;/color&gt;
+or use a &lt;color=yellow&gt;waste bag&lt;/color&gt; to relieve yourself, otherwise you might soil your &lt;color=yellow&gt;suit&lt;/color&gt;.</Value>
+    </Record>
+    <Record>
+      <Key>SoiledHeading</Key>
+      <Value>Soiled Environment</Value>
+    </Record>
+    <Record>
+      <Key>SoiledDescription</Key>
+      <Value>The current environment is exposing you to &lt;color=orange&gt;polluted water&lt;/color&gt;.
+You need to move away or flush your &lt;color=yellow&gt;suit&lt;/color&gt; to remove.</Value>
+    </Record>
+    <Record>
+      <Key>SanitationPacketFull</Key>
+      <Value>{LOCAL:Thing} is full</Value>
+    </Record>
+    <Record>
+      <Key>DefecateSuitFail</Key>
+      <Value>Failed: Wearing Suit</Value>
+    </Record>
+    <Record>
+      <Key>DefecateNeedFail</Key>
+      <Value>Failed: No Need</Value>
+    </Record>
+    <Record>
+      <Key>DefecatePacketFull</Key>
+      <Value>Failed: Packet Full</Value>
+    </Record>
+    <Record>
+      <Key>DifficultyCannotDefecateThroughSuit</Key>
+      <Value>&lt;color=yellow&gt;Defecating&lt;/color&gt; through a &lt;color=white&gt;Suit&lt;/color&gt; is &lt;color=red&gt;disabled&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>GravityDescription</Key>
+      <Value>The gravitational acceleration acting on the rocket, in m/s.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionHealthDamage</Key>
+      <Value>The total amount of health damage on the entity</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionStunDamage</Key>
+      <Value>The amount of stun damage on the entity</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispense</Key>
+      <Value>The device will dispense once, used in logic mode for export devices.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispenseSlot</Key>
+      <Value>Set to the index of a stored item to dispense that specific item once. The device dispenses it then resets this back to -1. A value of -1 means idle.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingInput2</Key>
+      <Value>The input 2 setting.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingOutput2</Key>
+      <Value>The output 2 setting.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionAdvance</Key>
+      <Value>Set to 1 to pull the advance lever and move the process to its next stage.</Value>
+    </Record>
+    <Record>
+      <Key>ForgeRequiresZeroGravity</Key>
+      <Value>Requires zero gravity to operate</Value>
+    </Record>
+    <Record>
+      <Key>ForgeAdvance</Key>
+      <Value>Advance</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetTemperature</Key>
+      <Value>Temperature {LOCAL:Current} Target {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetPressure</Key>
+      <Value>Pressure {LOCAL:Current} Target {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputCrewModule</Key>
+      <Value>Will &lt;color=white&gt;Output&lt;/color&gt; into {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>CableRunTooLong</Key>
+      <Value>Cable run is too long</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoValidTarget</Key>
+      <Value>No valid target for cable run</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNotEnoughCable</Key>
+      <Value>Not enough &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt; (&lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt;) for this run</Value>
+    </Record>
+    <Record>
+      <Key>CableRunLength</Key>
+      <Value>Placing &lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt; x {LOCAL:Cable} (costs &lt;color=yellow&gt;{LOCAL:Cost}&lt;/color&gt; x &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt;)</Value>
+    </Record>
+    <Record>
+      <Key>LoadingScreenDeserializingPylons</Key>
+      <Value>Deserializing Pylons</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoCoil</Key>
+      <Value>No cable coil to run</Value>
+    </Record>
+    <Record>
+      <Key>BulkheadMustBeCentered</Key>
+      <Value>A &lt;color=green&gt;Crew Bulkhead&lt;/color&gt; must be placed on the central column of the &lt;color=green&gt;Fuselage&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>UnableToDeploy</Key>
+      <Value>Unable to deploy</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputNetworkInvalid</Key>
+      <Value>&lt;color=yellow&gt;Output&lt;/color&gt; network is invalid</Value>
+    </Record>
+    <Record>
+      <Key>RocketLowOrbit</Key>
+      <Value>Low Orbit</Value>
+    </Record>
+    <Record>
+      <Key>RocketActionDeploying</Key>
+      <Value>Deploying</Value>
+    </Record>
+    <Record>
+      <Key>DeviceNetworkInvalidSpecified</Key>
+      <Value>&lt;color=yellow&gt;{LOCAL:NETWORK}&lt;/color&gt; network is invalid</Value>
+    </Record>
+    <Record>
+      <Key>OrSubstitute</Key>
+      <Value> or {LOCAL:Value}</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToEat</Key>
+      <Value>&lt;color=green&gt;Hunger&lt;/color&gt; is disabled</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToDrink</Key>
+      <Value>&lt;color=green&gt;Thirst&lt;/color&gt; is disabled</Value>
+    </Record>
+    <Record>
+      <Key>PylonLink</Key>
+      <Value>Link</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartLink</Key>
+      <Value>Start Link</Value>
+    </Record>
+    <Record>
+      <Key>PylonCompleteLink</Key>
+      <Value>Complete Link - {LOCAL:Quantity} Cables</Value>
+    </Record>
+    <Record>
+      <Key>PylonUnlink</Key>
+      <Value>Unlink</Value>
+    </Record>
+    <Record>
+      <Key>ConnectionLimitReached</Key>
+      <Value>Connection limit reached</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartNodeTooFar</Key>
+      <Value>Start node is too far away</Value>
+    </Record>
+    <Record>
+      <Key>PylonNeedCablesToLink</Key>
+      <Value>You need {LOCAL:Quantity} cables to complete link</Value>
+    </Record>
+    <Record>
+      <Key>PylonCantConnect</Key>
+      <Value>Can't connect</Value>
+    </Record>
+    <Record>
+      <Key>PylonTerminusNeedsPylon</Key>
+      <Value>Terminals must link through a pylon</Value>
+    </Record>
+    <Record>
+      <Key>PylonPathObstructed</Key>
+      <Value>Cable path is obstructed</Value>
+    </Record>
+    <Record>
+      <Key>PylonNoConnectionsToUnlink</Key>
+      <Value>No connections to unlink</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTarget</Key>
+      <Value>No Target</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetLocked</Key>
+      <Value>Turn off to change target</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTargetsAvailable</Key>
+      <Value>No available pylons to target</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNeedsTarget</Key>
+      <Value>Select a target first</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetUnavailable</Key>
+      <Value>{LOCAL:Name} is unavailable</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonOrbitOnly</Key>
+      <Value>Can only be built in orbit</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonGroundOnly</Key>
+      <Value>Cannot be built in orbit</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNotInRocket</Key>
+      <Value>Cannot be built inside a rocket</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlocked</Key>
+      <Value>Microwave pylon's path is blocked by {LOCAL:Name}</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlockedTerrain</Key>
+      <Value>Microwave pylon's path is blocked by terrain</Value>
     </Record>
   </GameStrings>
   <GameTip />
